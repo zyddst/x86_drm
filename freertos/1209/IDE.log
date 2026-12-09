@@ -1,0 +1,48 @@
+18:59:05 DEBUG : Logs will be stored at '/lhome/ubuser/workspace/hualei/vitis_wk_1209/IDE.log'.
+18:59:05 INFO  : Launching XSCT server: xsct -n  -interactive /lhome/ubuser/workspace/hualei/vitis_wk_1209/temp_xsdb_launch_script.tcl
+18:59:07 INFO  : Platform repository initialization has completed.
+18:59:07 INFO  : Registering command handlers for Vitis TCF services
+18:59:08 INFO  : XSCT server has started successfully.
+18:59:08 INFO  : Successfully done setting XSCT server connection channel  
+18:59:08 INFO  : plnx-install-location is set to ''
+18:59:08 INFO  : Successfully done query RDI_DATADIR 
+18:59:08 INFO  : Successfully done setting workspace for the tool. 
+18:59:12 INFO  : Checking for BSP changes to sync application flags for project 'unify3x'...
+18:59:30 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+18:59:42 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+18:59:42 INFO  : Jtag cable 'Digilent JTAG-SMT2NC 210308AB0BDA' is selected.
+18:59:42 INFO  : 'jtag frequency' command is executed.
+18:59:42 INFO  : Sourcing of '/tools/Xilinx/Vitis/2022.1/scripts/vitis/util/zynqmp_utils.tcl' is done.
+18:59:42 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && level==0 && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-24738093-0"}' command is executed.
+18:59:57 INFO  : Device configured successfully with "/lhome/ubuser/workspace/hualei/vitis_wk_1209/unify3x/_ide/bitstream/soc_top.bit"
+18:59:57 INFO  : Context for 'APU' is selected.
+18:59:57 INFO  : Hardware design and registers information is loaded from '/lhome/ubuser/workspace/hualei/vitis_wk_1209/dc8200fs_soc/export/dc8200fs_soc/hw/soc_top.xsa'.
+18:59:57 INFO  : 'configparams force-mem-access 1' command is executed.
+18:59:57 INFO  : Context for 'APU' is selected.
+18:59:57 INFO  : Boot mode is read from the target.
+18:59:57 INFO  : Context for processor 'psu_cortexr5_0' is selected.
+18:59:58 INFO  : Processor reset is completed for 'psu_cortexr5_0'.
+18:59:58 INFO  : The application '/lhome/ubuser/workspace/hualei/vitis_wk_1209/dc8200fs_soc/export/dc8200fs_soc/sw/dc8200fs_soc/boot/fsbl.elf' is downloaded to processor 'psu_cortexr5_0'.
+18:59:58 INFO  : 'set bp_59_58_fsbl_bp [bpadd -addr &XFsbl_Exit]' command is executed.
+19:00:58 WARN  : Exit breakpoint of FSBL (XFsbl_Exit) is not hit within allocated wait time of '60' seconds.
+Note: To wait for a fixed amount of time specify the FSBL function as empty in launch configuration. Use 'IDE_FSBL_BP_HIT_WAIT_TIME' environment variable in launch configuration to modify the wait time (seconds).
+Reason: timeout: target has not halted
+19:00:58 INFO  : 'bpremove $bp_59_58_fsbl_bp' command is executed.
+19:01:04 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+source /tools/Xilinx/Vitis/2022.1/scripts/vitis/util/zynqmp_utils.tcl
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && level==0 && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-24738093-0"}
+fpga -file /lhome/ubuser/workspace/hualei/vitis_wk_1209/unify3x/_ide/bitstream/soc_top.bit
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-5ba00477-0"}
+loadhw -hw /lhome/ubuser/workspace/hualei/vitis_wk_1209/dc8200fs_soc/export/dc8200fs_soc/hw/soc_top.xsa -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-5ba00477-0"}
+set mode [expr [mrd -value 0xFF5E0200] & 0xf]
+targets -set -nocase -filter {name =~ "*R5*#0" && jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-5ba00477-0"}
+rst -processor
+dow /lhome/ubuser/workspace/hualei/vitis_wk_1209/dc8200fs_soc/export/dc8200fs_soc/sw/dc8200fs_soc/boot/fsbl.elf
+set bp_59_58_fsbl_bp [bpadd -addr &XFsbl_Exit]
+con -block -timeout 60
+bpremove $bp_59_58_fsbl_bp
+----------------End of Script----------------
+
