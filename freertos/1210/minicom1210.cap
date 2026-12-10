@@ -1,0 +1,114 @@
+Xilinx Zynq MP First Stage Boot Loader 
+Release 2022.1   Dec 10 2026  -  02:19:15
+PMU-FW is not running, certain applications may not be supported.
+start to set pixcl clk...
+set vdp0 pixcl clk
+set vdp1 pixcl clk
+start simple test
+Vivante DC version 1.2.0
+Vivante DC hardware:
+chip id:             0x00008200
+chip revision:       0x00006001
+chip patch revision: 0x00000015
+chip info:           0x10211110
+product id:          0x02082000
+eco id:              0x00000000
+customer id:         0x0000031b
+release date:        0x20240912
+release time:        0x11003000
+start register irq handler
+irq enable success
+FreeRTOS has no need to open device memory.
+initial file system.
+FreeRTOS has no need to open device memory.
+initial file system.
+viv_os_file_open: file case/list_3d.txt open failed, result: 4.
+deinit file system.
+FreeRTOS has no need to close device memory.
+deinit file system.
+FreeRTOS has no need to close device memory.
+All          : 0
+pass         : 0
+fail         : 0
+Unsupported  : 0
+Not Exist    : 0
+Warning: return statement has been called from task main task, deleting it
+Xilinx Zynq MP First Stage Boot Loader 
+Release 2022.1   Dec 10 2026  -  02:19:15
+PMU-FW is not running, certain applications may not be supported.
+start to set pixcl clk...
+set vdp0 pixcl clk
+set vdp1 pixcl clk
+start simple test
+Vivante DC version 1.2.0
+Vivante DC hardware:
+chip id:             0x00008200
+chip revision:       0x00006001
+chip patch revision: 0x00000015
+chip info:           0x10211110
+product id:          0x02082000
+eco id:              0x00000000
+customer id:         0x0000031b
+release date:        0x20240912
+release time:        0x11003000
+start register irq handler
+irq enable success
+FreeRTOS has no need to open device memory.
+initial file system.
+FreeRTOS has no need to open device memory.
+initial file system.
+CASE [001/001]: Layer0.format.ARGB8888.linear.txt
+viv_os_mem_free try to free an invalid memory.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+Frame_0/Display_0 golden:       a7eb599b90b015743aad1ecce41e4b82
+Frame_0/Display_0 md5 checksum: a7eb599b90b015743aad1ecce41e4b81
+Fail: the result a7eb599b90b015743aad1ecce41e4b81 cannot match the golden a7eb599b90b015743aad1ecce41e4b82!
+Frame_0 Fail
+start to dump false/Frame0.Layer0.format.ARGB8888.linear.txt.bmp
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+Panel0 writeback buffer overflow.
+deinit file system.
+FreeRTOS has no need to close device memory.
+deinit file system.
+FreeRTOS has no need to close device memory.
+All          : 1
+pass         : 0
+fail         : 1
+Unsupported  : 0
+Not Exist    : 0
+Warning: return statement has been called from task main task, deleting it
