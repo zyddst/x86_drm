@@ -1,0 +1,92 @@
+Xilinx Zynq MP First Stage Boot Loader 
+Release 2022.1   Dec 10 2026  -  04:34:14
+PMU-FW is not running, certain applications may not be supported.
+[DBG] *** unify3x dc8200fs_1210_test2 build ***
+start to set pixcl clk...
+set vdp0 pixcl clk
+set vdp1 pixcl clk
+start simple test
+Vivante DC version 1.2.0
+Vivante DC hardware:
+chip id:             0x00008200
+chip revision:       0x00006001
+chip patch revision: 0x00000015
+chip info:           0x10211110
+product id:          0x02082000
+eco id:              0x00000000
+customer id:         0x0000031b
+release date:        0x20240912
+release time:        0x11003000
+start register irq handler
+irq enable success
+FreeRTOS has no need to open device memory.
+initial file system.
+FreeRTOS has no need to open device memory.
+initial file system.
+[DBG] case list case/list.txt loaded: case_num=1
+CASE [001/001]: Layer0.format.ARGB8888.linear.txt
+viv_os_mem_free try to free an invalid memory.
+[DBG] core set_output: disp=0 enable=1 type=0
+[DBG] core set_output: disp=1 enable=0 type=0
+[DBG] viv_set_commit(0x1)
+[DBG] commit: mask=0x1 en0=1 en1=0
+[DBG] start route: mask=0x1 used=0x0 en0=1 en1=0
+[DBG] case 01: start panel0
+[DBG] panel start cfg: mask=0x1 wr=0x00000001
+[DBG] panel start cfg: readback=0x00000001
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+Frame_0/Display_0 golden:       a7eb599b90b015743aad1ecce41e4b82
+Frame_0/Display_0 md5 checksum: a7eb599b90b015743aad1ecce41e4b81
+Fail: the result a7eb599b90b015743aad1ecce41e4b81 cannot match the golden a7eb599b90b015743aad1ecce41e4b82!
+Frame_0 Fail
+start to dump false/Frame0.Layer0.format.ARGB8888.linear.txt.bmp
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+get interrupt!
+DC Panel0 intr.
+Panel0 writeback done interrupt.
+[DBG] core set_output: disp=0 enable=0 type=0
+[DBG] viv_set_commit(0x1)
+[DBG] commit: mask=0x1 en0=0 en1=0
+[DBG] start route: mask=0x1 used=0x0 en0=0 en1=0
+[DBG] case 01: SKIP (en0=0)
+deinit file system.
+FreeRTOS has no need to close device memory.
+deinit file system.
+FreeRTOS has no need to close device memory.
+All          : 1
+pass         : 0
+fail         : 1
+Unsupported  : 0
+Not Exist    : 0
+Warning: return statement has been called from task main task, deleting it
