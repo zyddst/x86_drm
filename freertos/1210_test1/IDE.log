@@ -1,0 +1,63 @@
+11:17:27 DEBUG : Logs will be stored at '/lhome/ubuser/workspace/hualei/vitis_wk_1210_test/IDE.log'.
+11:17:28 INFO  : Launching XSCT server: xsct -n  -interactive /lhome/ubuser/workspace/hualei/vitis_wk_1210_test/temp_xsdb_launch_script.tcl
+11:17:28 INFO  : Registering command handlers for Vitis TCF services
+11:17:28 INFO  : Platform repository initialization has completed.
+11:17:30 INFO  : XSCT server has started successfully.
+11:17:30 INFO  : plnx-install-location is set to ''
+11:17:30 INFO  : Successfully done setting XSCT server connection channel  
+11:17:30 INFO  : Successfully done query RDI_DATADIR 
+11:17:30 INFO  : Successfully done setting workspace for the tool. 
+11:17:48 INFO  : Platform 'dc8200fs_soc' is added to custom repositories.
+11:17:51 INFO  : [Import] Updating active build configuration of the system project 'unify3x_system' to 'Debug' after the import.
+11:18:41 INFO  : Result from executing command 'getProjects': dc8200fs_soc
+11:18:41 INFO  : Result from executing command 'getPlatforms': dc8200fs_soc|/lhome/ubuser/workspace/hualei/vitis_wk_1210_test/dc8200fs_soc/export/dc8200fs_soc/dc8200fs_soc.xpfm;xilinx_zcu102_base_202210_1|/tools/Xilinx/Vitis/2022.1/base_platforms/xilinx_zcu102_base_202210_1/xilinx_zcu102_base_202210_1.xpfm;xilinx_zcu102_base_dfx_202210_1|/tools/Xilinx/Vitis/2022.1/base_platforms/xilinx_zcu102_base_dfx_202210_1/xilinx_zcu102_base_dfx_202210_1.xpfm;xilinx_zcu104_base_202210_1|/tools/Xilinx/Vitis/2022.1/base_platforms/xilinx_zcu104_base_202210_1/xilinx_zcu104_base_202210_1.xpfm
+11:18:44 INFO  : Checking for BSP changes to sync application flags for project 'unify3x'...
+11:19:17 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:19:24 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:19:39 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+11:19:39 INFO  : Jtag cable 'Digilent JTAG-SMT2NC 210308AB0BDA' is selected.
+11:19:39 INFO  : 'jtag frequency' command is executed.
+11:19:39 INFO  : Sourcing of '/tools/Xilinx/Vitis/2022.1/scripts/vitis/util/zynqmp_utils.tcl' is done.
+11:19:39 INFO  : Context for 'APU' is selected.
+11:19:40 INFO  : System reset is completed.
+11:19:43 INFO  : 'after 3000' command is executed.
+11:19:43 INFO  : Context for 'RPU' is selected.
+11:19:43 INFO  : Split mode is enabled for R5#1
+11:19:43 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && level==0 && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-24738093-0"}' command is executed.
+11:19:58 INFO  : Device configured successfully with "/lhome/ubuser/workspace/hualei/vitis_wk_1210_test/unify3x/_ide/bitstream/soc_top.bit"
+11:19:58 INFO  : Context for 'APU' is selected.
+11:19:59 INFO  : Hardware design and registers information is loaded from '/lhome/ubuser/workspace/hualei/vitis_wk_1210_test/dc8200fs_soc/export/dc8200fs_soc/hw/soc_top.xsa'.
+11:19:59 INFO  : 'configparams force-mem-access 1' command is executed.
+11:19:59 INFO  : Context for 'APU' is selected.
+11:19:59 INFO  : Boot mode is read from the target.
+11:19:59 INFO  : Context for processor 'psu_cortexr5_0' is selected.
+11:19:59 INFO  : Processor reset is completed for 'psu_cortexr5_0'.
+11:19:59 INFO  : The application '/lhome/ubuser/workspace/hualei/vitis_wk_1210_test/dc8200fs_soc/export/dc8200fs_soc/sw/dc8200fs_soc/boot/fsbl.elf' is downloaded to processor 'psu_cortexr5_0'.
+11:19:59 INFO  : 'set bp_19_59_fsbl_bp [bpadd -addr &XFsbl_Exit]' command is executed.
+11:20:59 WARN  : Exit breakpoint of FSBL (XFsbl_Exit) is not hit within allocated wait time of '60' seconds.
+Note: To wait for a fixed amount of time specify the FSBL function as empty in launch configuration. Use 'IDE_FSBL_BP_HIT_WAIT_TIME' environment variable in launch configuration to modify the wait time (seconds).
+Reason: timeout: target has not halted
+11:20:59 INFO  : 'bpremove $bp_19_59_fsbl_bp' command is executed.
+11:21:01 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+source /tools/Xilinx/Vitis/2022.1/scripts/vitis/util/zynqmp_utils.tcl
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-5ba00477-0"}
+rst -system
+after 3000
+targets -set -nocase -filter {name =~"RPU*" && jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-5ba00477-0"}
+enable_split_mode
+targets -set -filter {jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && level==0 && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-24738093-0"}
+fpga -file /lhome/ubuser/workspace/hualei/vitis_wk_1210_test/unify3x/_ide/bitstream/soc_top.bit
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-5ba00477-0"}
+loadhw -hw /lhome/ubuser/workspace/hualei/vitis_wk_1210_test/dc8200fs_soc/export/dc8200fs_soc/hw/soc_top.xsa -mem-ranges [list {0x80000000 0xbfffffff} {0x400000000 0x5ffffffff} {0x1000000000 0x7fffffffff}] -regs
+configparams force-mem-access 1
+targets -set -nocase -filter {name =~"APU*" && jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-5ba00477-0"}
+set mode [expr [mrd -value 0xFF5E0200] & 0xf]
+targets -set -nocase -filter {name =~ "*R5*#0" && jtag_cable_name =~ "Digilent JTAG-SMT2NC 210308AB0BDA" && jtag_device_ctx=="jsn-JTAG-SMT2NC-210308AB0BDA-5ba00477-0"}
+rst -processor
+dow /lhome/ubuser/workspace/hualei/vitis_wk_1210_test/dc8200fs_soc/export/dc8200fs_soc/sw/dc8200fs_soc/boot/fsbl.elf
+set bp_19_59_fsbl_bp [bpadd -addr &XFsbl_Exit]
+con -block -timeout 60
+bpremove $bp_19_59_fsbl_bp
+----------------End of Script----------------
+
