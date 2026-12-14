@@ -1,0 +1,7 @@
+Integration/Integration.test.02.txt
+Integration/Integration.test.04.txt
+Integration/Integration.test.05.txt
+Integration/Integration.test.06.txt
+Integration/Integration.test.07.txt
+Integration/Integration.test.08.txt
+Integration/Integration.test.09.txt

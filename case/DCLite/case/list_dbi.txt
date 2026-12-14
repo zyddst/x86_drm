@@ -1,0 +1,2 @@
+Output/DBI.TypeB.D8R6G6B6.layer0.format.ARGB8888.320X480.linear.multiFrame.txt
+Output/DBI.TypeB.D8R6G6B6.layer0.format.ARGB8888.320X480.linear.txt

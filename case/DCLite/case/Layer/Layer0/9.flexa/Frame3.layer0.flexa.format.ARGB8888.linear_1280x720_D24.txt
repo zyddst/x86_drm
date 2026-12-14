@@ -1,0 +1,143 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "Outdoor_ARGB8888_1280x720_LINEAR.bmp",
+                "flexa": {
+                  "flexa_enable": 1,
+                  "stream_id": 1,
+                  "consumer_id": 0,
+                  "seg_num": 2
+                },
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1280,
+                "imageHeight": 720,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1280,
+                "brY": 720,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1280X720@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x8d95a11d",
+                "fullCrcGolden1": "0x4d0751c",
+                "fullCrcGolden2": "0xeb24375d",
+                "fullCrcGolden3": "0x325e79b9",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "b12bc0a415b769fa453c5a4395a1b9d8"
+            }
+        }
+    },
+    "1": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "Outdoor_ARGB8888_1280x720_LINEAR.bmp",
+                "flexa": {
+                  "flexa_enable": 1,
+                  "stream_id": 1,
+                  "consumer_id": 0,
+                  "seg_num": 2
+                },
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1280,
+                "imageHeight": 720,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1280,
+                "brY": 720,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1280X720@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x8d95a11d",
+                "fullCrcGolden1": "0x4d0751c",
+                "fullCrcGolden2": "0xeb24375d",
+                "fullCrcGolden3": "0x325e79b9",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "b12bc0a415b769fa453c5a4395a1b9d8"
+            }
+        }
+    },
+    "2": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "Outdoor_ARGB8888_1280x720_LINEAR.bmp",
+                "flexa": {
+                  "flexa_enable": 1,
+                  "stream_id": 1,
+                  "consumer_id": 0,
+                  "seg_num": 2
+                },
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1280,
+                "imageHeight": 720,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1280,
+                "brY": 720,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1280X720@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x8d95a11d",
+                "fullCrcGolden1": "0x4d0751c",
+                "fullCrcGolden2": "0xeb24375d",
+                "fullCrcGolden3": "0x325e79b9",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "b12bc0a415b769fa453c5a4395a1b9d8"
+            }
+        }
+    }
+}}

@@ -1,0 +1,1 @@
+SYS_SPACE_WRITE=$(./vivDCTestFull -c Layer/layer0/1.format/Layer0.format.BGR565.txt)

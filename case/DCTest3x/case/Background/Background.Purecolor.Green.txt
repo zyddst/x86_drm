@@ -1,0 +1,21 @@
+{"Frame": {
+    "0": {
+        "background": {
+            "0":{
+                "backgroundEnable": 1,
+                "bgColor": 0xFF00FF00,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "aa8bc48f9bf21b54ecd6b6eee2db5eab"
+            }
+        }
+    }
+}}

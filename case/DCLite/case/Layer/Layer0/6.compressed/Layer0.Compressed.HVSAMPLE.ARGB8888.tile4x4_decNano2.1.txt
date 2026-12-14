@@ -1,0 +1,45 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "Lena_ARGB8_HVSAMPLE_4x4_512x512.raw",
+                "format": "ARGB8888",
+                "tiling": "TILE4X4",
+                "decodeMode": "HV_SAMPLE",
+                "imageWidth": 512,
+                "imageHeight": 512,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 512,
+                "brY": 512,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0,
+				"decNanoVersion": "NANO2.1"
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1024X768@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x8ecff902",
+                "fullCrcGolden1": "0xf28965d8",
+                "fullCrcGolden2": "0xcd399fbd",
+                "fullCrcGolden3": "0xd9c49197",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "ba224611390448d2e661f770f00d6cdd"
+            }
+        }
+    }
+}}

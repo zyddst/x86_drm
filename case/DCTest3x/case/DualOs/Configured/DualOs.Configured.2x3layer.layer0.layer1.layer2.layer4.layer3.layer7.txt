@@ -1,0 +1,109 @@
+{"Frame":{
+    "0":{
+        "dualOs": {
+            "dualOsMode": "Configured"
+        },
+        "layer":{
+            "0":{
+                "layerEnable": 1,
+                "resource": "rects_640x480_BLUE_ALPHA_0x80_A8R8G8B8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 0,
+                "display": 0
+            },
+            "1":{
+                "layerEnable": 1,
+                "resource": "rects_640x480_RED_ALPHA_0x80_A8R8G8B8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 640,
+                "tlY": 0,
+                "brX": 1280,
+                "brY": 480,
+                "zorder": 1,
+                "display": 0
+            },
+            "2":{
+                "layerEnable": 1,
+                "resource": "rects_640x480_GREEN_ALPHA_0x80_A8R8G8B8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 240,
+                "brX": 640,
+                "brY": 720,
+                "zorder": 2,
+                "display": 0
+            },
+            "4":{
+                "layerEnable": 1,
+                "resource": "A8R8G8B8.LINEAR.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 320,
+                "tlY": 120,
+                "brX": 960,
+                "brY": 600,
+                "zorder": 3,
+                "display": 1
+            },
+            "3":{
+                "layerEnable": 1,
+                "resource": "zero2_ARGB8_rotation_180.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 640,
+                "tlY": 240,
+                "brX": 1280,
+                "brY": 720,
+                "zorder": 4,
+                "display": 1
+            },
+            "7":{
+                "layerEnable": 1,
+                "resource": "rotation.FLIP_Y.A8R8G8B8.LINEAR.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 5,
+                "display": 1
+            }
+        },
+        "display":{
+            "0":{
+                "displayEnable": 1,
+                "displaySize": "1280X720@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "a7e63f5fb5fabde682c298511f909bd6"
+            },
+            "1":{
+                "displayEnable": 1,
+                "displaySize": "1280X720@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "99ff736412ce0cdc8e614452810f5410"
+            }
+        }
+    }
+}}

@@ -1,0 +1,55 @@
+{"Frame":{
+    "0":{
+        "dualOs": {
+            "dualOsMode": "Configured"
+        },
+        "layer":{
+            "1":{
+                "layerEnable": 1,
+                "resource": "A8R8G8B8_SupertileY_480x640.raw",
+                "format": "ARGB8888",
+                "tiling": "SUPERTILEY",
+                "imageWidth": 480,
+                "imageHeight": 640,
+                "rotation": "90",
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 0,
+                "display": 0
+            },
+            "7":{
+                "layerEnable": 1,
+                "resource": "zero2_R5G6B5.bmp",
+                "format": "RGB565",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "rotation": "FLIPY",
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 0,
+                "display": 1
+            }
+        },
+        "display":{
+            "0":{
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "2b12ad63dba87e7adba2363e380d3c35"
+            },
+            "1":{
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "c9edae0f985cad3f1dbca80b4e7db8b4"
+            }
+        }
+    }
+}}

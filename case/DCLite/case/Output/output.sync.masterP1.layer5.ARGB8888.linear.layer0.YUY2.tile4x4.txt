@@ -1,0 +1,81 @@
+{"Frame": {
+    "0": {
+        "layer": {
+		    "0":{
+                "layerEnable": 1,
+                "resource": "YUY2_tile4x4_640x480.raw",
+                "format": "YUY2",
+                "tiling": "TILE4X4",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            },
+            "5":{
+                "layerEnable": 1,
+                "resource": "zero2_ARGB8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+				"dpiTransMode": "VIDEO",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x3bd29ea4",
+                "fullCrcGolden1": "0x20a04f65",
+                "fullCrcGolden2": "0x8d4e7f42",
+                "fullCrcGolden3": "0x6557f01d",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "a228354e1d7447d79ddae7c30f08205d"
+            },
+            "1":{
+                "outputSyncEnable": 1,
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+				"dpiTransMode": "VIDEO",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x3bd29ea4",
+                "fullCrcGolden1": "0x8405f3ff",
+                "fullCrcGolden2": "0xda216202",
+                "fullCrcGolden3": "0xf256d5b7",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "a7eb599b90b015743aad1ecce41e4b81"
+            }
+        }
+    }
+}}

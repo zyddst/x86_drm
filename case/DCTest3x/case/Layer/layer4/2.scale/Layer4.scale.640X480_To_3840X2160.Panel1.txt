@@ -1,0 +1,38 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "4":{
+                "layerEnable": 1,
+                "resource": "A1R5G5B5.TILEMODE0.bmp",
+                "format": "ARGB1555",
+                "tiling": "TILE8X8",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "scale" : 1,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 3840,
+                "brY": 2160,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 4,
+                "display": 1
+            }
+        },
+        "display": {
+            "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "3840X2160@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "dcec403ee4739ae8dcdc0cd6f826c795"
+            }
+        }
+    }
+}}

@@ -1,0 +1,79 @@
+{"Frame": {
+    "0": {
+        "background": {
+            "0":{
+                "backgroundEnable": 1,
+                "bgColor": 0xFF00FF00,
+                "display": 0,
+                "colorbar": {
+                   "0":{
+                       "colorbarEnable": 1,
+                       "tlX": 0,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF000000
+                    },
+                   "1":{
+                       "colorbarEnable": 1,
+                       "tlX": 40,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFFFEBCD
+                    },
+                   "2":{
+                       "colorbarEnable": 1,
+                       "tlX": 80,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF0000FF
+                    },
+                   "3":{
+                       "colorbarEnable": 1,
+                       "tlX": 120,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF8A2BE2
+                    },
+                   "4":{
+                       "colorbarEnable": 1,
+                       "tlX": 160,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFA52A2A
+                    },
+                    "5":{
+                       "colorbarEnable": 1,
+                       "tlX": 200,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFDEB887
+                    },
+                    "6":{
+                       "colorbarEnable": 1,
+                       "tlX": 240,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF5F9EA0
+                    }
+                }
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "13c5ff348726a56c31d1af30e51ca08e"
+            }
+        }
+    }
+}}

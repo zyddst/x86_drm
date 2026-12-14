@@ -1,0 +1,77 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "00096_32bpp_formatARGB8888_2560x1600_LINEAR.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 2560,
+                "imageHeight": 1600,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1280,
+                "brY": 1440,
+                "rotation": "0",
+                "transparency": 0,
+                "colorKey": "0x0",
+                "colorKeyHigh": "0x0",
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            },
+            "1":{
+                "layerEnable": 1,
+                "resource": "00096_32bpp_formatARGB8888_2560x1600_LINEAR.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 2560,
+                "imageHeight": 1600,
+                "tlX": 1280,
+                "tlY": 0,
+                "brX": 2560,
+                "brY": 1440,
+                "rotation": "0",
+                "transparency": 0,
+                "colorKey": "0x0",
+                "colorKeyHigh": "0x0",
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0,
+				"half_start": 1
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "CUSTOMIZED",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x426f2b66",
+                "fullCrcGolden1": "0xf60b6479",
+                "fullCrcGolden2": "0x6ee009c",
+                "fullCrcGolden3": "0x615f37e7",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "39accf085e94de9ab3c83342cde91e30",
+                "hactive": 2560,
+				"hsync_start": 2784,
+				"hsync_end": 3064,
+                "htotal": 3568,
+                "vactive": 1440,
+                "vsync_start": 1443,
+                "vsync_end": 1448,
+                "vtotal": 1545
+            }
+        }
+    }
+}}

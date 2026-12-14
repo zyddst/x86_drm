@@ -1,0 +1,9 @@
+Output/SPI.layer0.GRAY256.390x450.txt
+Output/SPI.layer0.RGB111.390x450.txt
+Output/SPI.layer0.RGB332.390x450.txt
+Output/SPI.layer0.RGB565.390x450.txt
+Output/SPI.layer0.RGB565SWAP.390x450.txt
+Output/SPI.layer0.RGB666.390x450.txt
+Output/SPI.layer0.RGB888.390x450.txt
+Output/SPI.layer0.multiFrame.frameConfig.txt
+Output/SPI.layer0.RGB888.390x450.multi.features.txt

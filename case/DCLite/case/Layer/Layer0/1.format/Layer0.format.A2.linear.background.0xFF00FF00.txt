@@ -1,0 +1,56 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "A2_LINEAR_640X480_A_0x02.raw",
+                "format": "A2",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+				"blendEnable": 1,
+                "blendMode": "SRC_OVER",
+                "srcGlobalAlphaMode": "NORMAL",
+                "dstGlobalAlphaMode": "NORMAL",
+                "srcAlphaMode": "NORMAL",
+                "dstAlphaMode": "NORMAL",
+                "srcGlobalAlphaValue": "0xFFFFFFFF",
+                "dstGlobalAlphaValue": "0xFFFFFFFF",
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+		"background": {
+            "0":{
+                "backgroundEnable": 1,
+                "bgColor": "0xFF00FF00"
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x3bd29ea4",
+                "fullCrcGolden1": "0x9c00bff4",
+                "fullCrcGolden2": "0x6850b524",
+                "fullCrcGolden3": "0x42b309b2",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "addac5b70b258d2df75aa164dfb44166"
+            }
+        }
+    }
+}}

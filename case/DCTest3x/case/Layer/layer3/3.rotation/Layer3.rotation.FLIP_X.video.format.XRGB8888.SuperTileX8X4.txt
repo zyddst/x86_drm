@@ -1,0 +1,37 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "3":{
+                "layerEnable": 1,
+                "resource": "X8R8G8B8.SUPERTILEX_8X8.bmp",
+                "format": "XRGB8888",
+                "tiling": "SUPERTILEX",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "FLIPX",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 3,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "28f2a6ef6935bd8c8558dc37f5cdd94c"
+            }
+        }
+    }
+}}

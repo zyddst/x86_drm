@@ -1,0 +1,19 @@
+{"Config": {
+    "framebuffer": {
+        "resource": "zero2_ARGB8.bmp",
+        "format": 0x6,
+        "width": 640,
+        "height": 480,
+        "tiling": 0,
+        "alphaMode": 1,
+        "dither": 1,
+        "gamma" : 0,
+        "rotangle": 0
+    },
+    "dest": {
+        "golden": "gal2DDither001_001.bmp",
+        "format": 0x6
+    }
+}}
+
+

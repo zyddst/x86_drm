@@ -1,0 +1,45 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "VG_LITE_TILE4X4_320x320_ARGB8888_320x320_HVSAMPLE.raw",
+                "format": "ARGB8888",
+                "tiling": "TILE4X4",
+                "decodeMode": "HV_SAMPLE",
+                "imageWidth": 320,
+                "imageHeight": 320,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 320,
+                "brY": 320,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0,
+                "decNanoVersion": "NANO2.2"
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1024X768@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x8ecff902",
+                "fullCrcGolden1": "0xd1add9b",
+                "fullCrcGolden2": "0xc7427167",
+                "fullCrcGolden3": "0x9ce0e180",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "ff75e1dbd6d4efb8a3bfc76621b7529e"
+            }
+        }
+    }
+}}

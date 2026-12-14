@@ -1,0 +1,1 @@
+source ./case/InjectError/baremental/test_dc8200_0001_decompress_NV16_R_YV12_R_YV12_R_YV12_R_YV12_R_YV12_R_ARGB8888_ARGB8888/run_cmd.sh

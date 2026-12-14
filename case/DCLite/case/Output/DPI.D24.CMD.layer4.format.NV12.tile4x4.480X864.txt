@@ -1,0 +1,74 @@
+{"Frame": {
+
+    "0": {
+
+        "layer": {
+
+            "4":{
+
+                "layerEnable": 1,
+
+                "resource": "NV12_tile4x4_480x800.raw",
+
+                "format": "NV12",
+
+                "tiling": "TILE4X4",
+
+                "imageWidth": 480,
+
+                "imageHeight": 800,
+
+                "tlX": 0,
+
+                "tlY": 0,
+
+                "brX": 480,
+
+                "brY": 800,
+
+                "transparency": 0,
+
+                "colorKey": "0x0",
+
+                "colorKeyHigh": "0x0"
+
+                "blendEnable": 0,
+
+                "zorder": 4
+
+            }
+
+        },
+
+        "display": {
+
+            "1":{
+
+                "gammaEnable": 0,
+
+                "ditherEnable": 0,
+
+                "displayEnable": 1,
+
+                "displaySize": "480X864@60",
+
+                "displayType": "DPI",
+
+                "dpiTransMode": "COMMAND",
+
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x30daee4",
+                "fullCrcGolden1": "0xc470d7fc",
+                "fullCrcGolden2": "0x8e8c64e7",
+                "fullCrcGolden3": "0x75088094",
+                "fullCrcPosition": "CRC_OUTPUT",
+
+				"golden": "ea091c69921a13da8437a90886980e5a"
+            }
+
+        }
+
+    }
+
+}}

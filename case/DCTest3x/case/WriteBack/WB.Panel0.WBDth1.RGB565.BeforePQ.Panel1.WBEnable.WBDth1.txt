@@ -1,0 +1,70 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "viv_1920x1200_City_Paris_ARGB8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1920,
+                "imageHeight": 1200,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1920,
+                "brY": 1200,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            },
+			"1":{
+                "layerEnable": 1,
+                "resource": "viv_1920x1200_City_Paris_ARGB8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1920,
+                "imageHeight": 1200,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1920,
+                "brY": 1200,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 1
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "ditherEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1920X1200@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "wbditherEnable": 1,
+                "wbFormat": "RGB565",
+                "wbPosition": "BEFORE_PQ",
+                "golden": "1847c25a65a2cbb845b0f811b81b84cf"
+            },
+			"1":{
+                "gammaEnable": 0,
+                "ditherEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1920X1200@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "wbditherEnable": 1,
+                "golden": "4a061effa9de0b53133b64d4b3fc8c38"
+            }
+        }
+    }
+}}

@@ -1,0 +1,41 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "2":{
+                "layerEnable": 1,
+                "resource": "VIV_Background_1280_720.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1280,
+                "imageHeight": 720,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 1,
+                "roiX": 0,
+                "roiY": 240,
+                "roiW": 640,
+                "roiH": 480,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 2,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "7e3e444601d6e7f71c266295b4b4ea4d"
+            }
+        }
+    }
+}}

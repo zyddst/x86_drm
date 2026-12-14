@@ -1,0 +1,38 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "viv_1920x1200_City_Paris_ARGB8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1920,
+                "imageHeight": 1200,
+                "scale" : 1,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1280,
+                "brY": 720,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 1
+            }
+        },
+        "display": {
+            "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1280X720@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "8dc2ac2502af8febeb46fb066480bde4"
+            }
+        }
+    }
+}}

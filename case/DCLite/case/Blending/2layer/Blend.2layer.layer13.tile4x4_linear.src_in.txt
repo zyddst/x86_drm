@@ -1,0 +1,71 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "1":{
+                "layerEnable": 1,
+                "resource": "ARGB8888_Tile4x4_640x480.raw",
+                "format": "ARGB8888",
+                "tiling": "TILE4X4",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 1,
+                "display": 0
+            },
+            "3":{
+                "layerEnable": 1,
+                "resource": "ALPHA0xFF_COLOR0x0000FF_640x480.bmp",
+                "format": "ABGR8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 1,
+                "blendMode": "SRC_IN",
+                "srcGlobalAlphaMode": "GLOBAL",
+                "dstGlobalAlphaMode": "GLOBAL",
+                "srcAlphaMode": "NORMAL",
+                "dstAlphaMode": "NORMAL",
+                "srcGlobalAlphaValue": "0x50505050",
+                "dstGlobalAlphaValue": "0x50505050",
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 3,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x3bd29ea4",
+                "fullCrcGolden1": "0xe6332860",
+                "fullCrcGolden2": "0x4c77a3ec",
+                "fullCrcGolden3": "0x22bc1a7f",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "c369b22a372790fd4c386058d916f6c8"
+            }
+        }
+    }
+}}

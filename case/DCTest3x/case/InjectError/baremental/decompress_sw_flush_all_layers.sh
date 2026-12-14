@@ -1,0 +1,1 @@
+source ./case/InjectError/baremental/test_dc8200_0001_decompress_enable_sw_flush_all_layers/run_cmd.sh

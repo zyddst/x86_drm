@@ -1,0 +1,30 @@
+{
+  "frame0_overlay0_buffer.txt": {
+    "address": "0x10000000",
+    "count_byte": 1310720
+  },
+  "frame0_overlay1_buffer.txt": {
+    "address": "0x10240000",
+    "count_byte": 614400
+  },
+  "frame0_panel0_gld_data_wb.txt": {
+    "address": "0x1056c000",
+    "count_byte": 1228800
+  },
+  "frame0_panel1_gld_data_wb.txt": {
+    "address": "0x10798000",
+    "count_byte": 1228800
+  },
+  "frame0_video0_buffer.txt": {
+    "address": "0x103d6000",
+    "count_byte": 614400
+  },
+  "page_table.txt": {
+    "address": "0x109c4000",
+    "count_byte": 4198400
+  },
+  "table_array.txt": {
+    "address": "0x10ec5000",
+    "count_byte": 8
+  }
+}

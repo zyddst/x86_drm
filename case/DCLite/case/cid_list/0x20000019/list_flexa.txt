@@ -1,0 +1,7 @@
+Layer/Layer0/9.flexa/Layer0.flexa.format.ARGB8888.linear_640x640_D24.txt
+Layer/Layer0/9.flexa/Layer0.flexa.format.ARGB8888.tile_640x480_D16.txt
+Layer/Layer0/9.flexa/Layer0.flexa.format.RGB888.linear_1280x800_D24.txt
+Layer/Layer0/9.flexa/Layer0.flexa.format.RGB888.tile4x4_640x480_D16.txt
+Layer/Layer0/9.flexa/Layer0.flexa.format.YUY2.linear_L8.txt
+Layer/Layer0/9.flexa/Layer0.flexa.format.YUY2.Tile4X4_640x480_D24.txt
+Layer/Layer0/9.flexa/Frame3.layer0.flexa.format.ARGB8888.linear_1280x720_D24.txt

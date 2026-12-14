@@ -1,0 +1,68 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "vivante_3840_2160.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 3840,
+                "imageHeight": 2160,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 3840,
+                "brY": 2160,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0     
+            },
+            "3":{
+                "layerEnable": 1,
+                "resource": "vivante_3840_2160.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 3840,
+                "imageHeight": 2160,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 3840,
+                "brY": 2160,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 3,
+                "display": 1
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "sync": 1,
+                "displaySize": "3840X2160@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "7c2a99305acfeb84a8ea19835e464aa8"
+            },
+            "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "sync": 1,
+                "displaySize": "3840X2160@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "7c2a99305acfeb84a8ea19835e464aa8"
+            }
+        }
+    }
+}}

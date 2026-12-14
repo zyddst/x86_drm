@@ -1,0 +1,97 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "scr_024_cursor_1920x1080_AR24.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1920,
+                "imageHeight": 1080,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1920,
+                "brY": 1080,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            },
+            "1":{
+                "layerEnable": 1,
+                "resource": "ARGB8_1920x1080_wall.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1920,
+                "imageHeight": 1080,
+                "tlX": 1920,
+                "tlY": 0,
+                "brX": 3840,
+                "brY": 1080,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 1,
+                "blendMode": "SRC_OVER",
+                "srcGlobalAlphaMode": "NORMAL",
+                "dstGlobalAlphaMode": "NORMAL",
+                "srcAlphaMode": "NORMAL",
+                "dstAlphaMode": "NORMAL",
+                "srcGlobalAlphaValue": "0xFFFFFFFF",
+                "dstGlobalAlphaValue": "0xFFFFFFFF",
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 1,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "outputSyncEnable": 1,
+		"dpiTransMode": "VIDEO",
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1920X1080@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x7de91d1a",
+                "fullCrcGolden1": "0xfbf9cfaa",
+                "fullCrcGolden2": "0xae852d1c",
+                "fullCrcGolden3": "0xb9184403",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "9c1729a28c0c1225167ab5ebc4c20578"
+            },
+	    "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1920X1080@60",
+                "displayType": "DPI",
+                "dpiTransMode": "VIDEO",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x7de91d1a",
+                "fullCrcGolden1": "0x2fc6d8a8",
+                "fullCrcGolden2": "0x4e6e6f4b",
+                "fullCrcGolden3": "0x6d638e4f",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "449030e109b180bd207da9aad88f268a"
+            }
+        },
+	"spliter": {
+            "enable": 1,
+            "left_start_x": 0,
+            "left_end_x": 1920,
+            "right_start_x": 1920,
+            "right_end_x": 3840,
+            "src_width": 3840,
+            "src_height": 1080
+        }
+    }
+}}

@@ -1,0 +1,113 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "4":{
+                "layerEnable": 1,
+                "resource": "formatARGB8888_LINEAR_390x450.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 390,
+                "imageHeight": 450,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 390,
+                "brY": 450,
+                "rotation": "0",
+                "clearEnable": 0,
+                "clearValue": "0xFF0000FF",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 4,
+                "display": 1
+            }
+        },
+        "display": {
+            "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "390X450@60",
+                "displayType": "SPI",
+                "displayFormat": "SPIRGB888",
+				"golden": "6cbf7dbdeccace219a79f0bd5ab782aa"
+            }
+        }
+    },
+    "1": {
+        "layer": {
+            "4":{
+                "layerEnable": 1,
+                "resource": "formatARGB8888_LINEAR_390x450_01.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 390,
+                "imageHeight": 450,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 390,
+                "brY": 450,
+                "rotation": "0",
+                "clearEnable": 0,
+                "clearValue": "0xFF0000FF",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 4,
+                "display": 1
+            }
+        },
+        "display": {
+            "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "390X450@60",
+                "displayType": "SPI",
+                "displayFormat": "SPIRGB888",
+				"golden": "8248356321a98f1c393f9cbc4ede4087"
+            }
+        }
+    },
+    "2": {
+        "layer": {
+            "4":{
+                "layerEnable": 1,
+                "resource": "formatARGB8888_LINEAR_390x450_02.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 390,
+                "imageHeight": 450,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 390,
+                "brY": 450,
+                "rotation": "0",
+                "clearEnable": 0,
+                "clearValue" : "0xFF0000FF",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 4,
+                "display": 1
+            }
+        },
+        "display": {
+            "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "390X450@60",
+                "displayType": "SPI",
+                "displayFormat": "SPIRGB888",
+				"golden": "327177820d5c7b30cdb5a5babf886fa9"
+            }
+        }
+    }
+}}

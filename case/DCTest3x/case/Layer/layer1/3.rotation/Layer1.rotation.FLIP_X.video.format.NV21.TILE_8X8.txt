@@ -1,0 +1,37 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "1":{
+                "layerEnable": 1,
+                "resource": "NV12.TILE8X8.1280X720.raw",
+                "format": "NV21",
+                "tiling": "TILE8X8",
+                "imageWidth": 1280,
+                "imageHeight": 720,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1280,
+                "brY": 720,
+                "rotation": "FLIPX",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1280X720@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "49c96339969857529b0234ef5d2afb39"
+            }
+        }
+    }
+}}

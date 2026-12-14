@@ -1,0 +1,1 @@
+source ./case/InjectError/baremental/test_dc8200_0001_mmu0_slave_not_present_exception/run_cmd.sh

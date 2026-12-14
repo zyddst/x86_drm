@@ -1,0 +1,107 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "rects_640x480_BLUE_ALPHA_0x80_A8R8G8B8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "896cab62ff4c6e3bc3589643081d96b8"
+            }
+        }
+    },
+	"1": {
+		"layer": {
+			"0":{
+				"layerEnable": 0,
+				"resource": "rects_640x480_BLUE_ALPHA_0x80_A8R8G8B8.bmp",
+				"format": "ARGB8888",
+				"tiling": "LINEAR",
+				"imageWidth": 640,
+				"imageHeight": 480,
+				"tlX": 0,
+				"tlY": 0,
+				"brX": 640,
+				"brY": 480,
+				"rotation": "0",
+				"transparency": 0,
+				"decompressEnable": 0,
+				"roiEnable": 0,
+				"blendEnable": 0,
+				"ditherEnable": 0,
+				"degammaEnable": 0,
+				"zorder": 0,
+				"display": 0
+			}
+		},
+		"display": {
+			"0":{
+				"gammaEnable": 0,
+				"displayEnable": 1,
+				"displaySize": "640X480@60",
+				"displayType": "DPI",
+				"displayFormat": "D24",
+				"golden": "cf2ef71f4a9e90c2f6013ba3b2257ed2"
+			}
+		}
+	},
+	"2": {
+		"layer": {
+			"0":{
+				"layerEnable": 1,
+				"resource": "rects_640x480_BLUE_ALPHA_0x80_A8R8G8B8.bmp",
+				"format": "ARGB8888",
+				"tiling": "LINEAR",
+				"imageWidth": 640,
+				"imageHeight": 480,
+				"tlX": 0,
+				"tlY": 0,
+				"brX": 640,
+				"brY": 480,
+				"rotation": "0",
+				"transparency": 0,
+				"decompressEnable": 0,
+				"roiEnable": 0,
+				"blendEnable": 0,
+				"ditherEnable": 0,
+				"degammaEnable": 0,
+				"zorder": 0,
+				"display": 1
+			}
+		},
+		"display": {
+			"1":{
+				"gammaEnable": 0,
+				"displayEnable": 1,
+				"displaySize": "640X480@60",
+				"displayType": "DPI",
+				"displayFormat": "D24",
+				"golden": "896cab62ff4c6e3bc3589643081d96b8"
+			}
+		}
+	}
+}}

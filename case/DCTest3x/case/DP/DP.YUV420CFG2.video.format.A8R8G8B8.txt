@@ -1,0 +1,17 @@
+{"Config": {
+    "framebuffer": {
+        "resource": "zero2_ARGB8.bmp",
+        "format": 0x6,
+        "width": 640,
+        "height": 480,
+        "tiling": 0,
+        "dither": 0,
+        "gamma" : 0,
+        "rotangle": 0
+    },
+    "dest": {
+        "golden": "DP.YUV420CFG2.video.format.A8R8G8B8.txt.raw",
+        "format": 0x6,
+        "dpformat": 0x301
+    }
+}}

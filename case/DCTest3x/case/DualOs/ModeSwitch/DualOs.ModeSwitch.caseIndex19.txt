@@ -1,0 +1,156 @@
+{"Frame": {
+    "0": {
+        "dualOs": {
+            "dualOsMode": "Default",
+            "DefaultMode": "Mode2"
+        },
+        "layer": {
+            "6":{
+                "layerEnable": 1,
+                "resource": "ALPHA0xFF_COLOR0xFF0000_640x480.bmp",
+                "format": "ABGR8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 0,
+                "display": 0
+            },
+            "4":{
+                "layerEnable": 1,
+                "resource": "ALPHA0xFF_COLOR0x0000FF_640x480.bmp",
+                "format": "ABGR8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "blendEnable": 1,
+                "blendMode": "DST_OVER",
+                "srcGlobalAlphaMode": "NORMAL",
+                "dstGlobalAlphaMode": "NORMAL",
+                "srcAlphaMode": "NORMAL",
+                "dstAlphaMode": "NORMAL",
+                "srcGlobalAlphaValue": 0xFFFFFFFF,
+                "dstGlobalAlphaValue": 0xFFFFFFFF,
+                "zorder": 1,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "187e249f4e23b28d4739accda7a39257"
+            }
+        }
+    },
+    "1": {
+        "layer": {
+            "6":{
+                "layerEnable": 0,
+                "resource": "ALPHA0xFF_COLOR0xFF0000_640x480.bmp",
+                "format": "ABGR8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 0,
+                "display": 0
+            },
+            "4":{
+                "layerEnable": 0,
+                "resource": "ALPHA0xFF_COLOR0x0000FF_640x480.bmp",
+                "format": "ABGR8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "blendEnable": 1,
+                "blendMode": "DST_OVER",
+                "srcGlobalAlphaMode": "NORMAL",
+                "dstGlobalAlphaMode": "NORMAL",
+                "srcAlphaMode": "NORMAL",
+                "dstAlphaMode": "NORMAL",
+                "srcGlobalAlphaValue": 0xFFFFFFFF,
+                "dstGlobalAlphaValue": 0xFFFFFFFF,
+                "zorder": 1,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "displayEnable": 0,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "0"
+            }
+        }
+    },
+    "2":{
+        "dualOs": {
+            "dualOsMode": "Configured"
+        },
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "ALPHA0xFF_COLOR0xFF0000_640x480.bmp",
+                "format": "ABGR8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 0,
+                "display": 1
+            },
+            "1":{
+                "layerEnable": 1,
+                "resource": "ALPHA0xFF_COLOR0x0000FF_640x480.bmp",
+                "format": "ABGR8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "blendEnable": 1,
+                "blendMode": "SRC_OVER",
+                "srcGlobalAlphaMode": "NORMAL",
+                "dstGlobalAlphaMode": "NORMAL",
+                "srcAlphaMode": "NORMAL",
+                "dstAlphaMode": "NORMAL",
+                "srcGlobalAlphaValue": 0xFFFFFFFF,
+                "dstGlobalAlphaValue": 0xFFFFFFFF,
+                "zorder": 1,
+                "display": 1
+            }
+        },
+        "display": {
+            "1":{
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "2e17cf2ad3dd76004bcd9b54fcff5827"
+            }
+        }
+    }
+}}

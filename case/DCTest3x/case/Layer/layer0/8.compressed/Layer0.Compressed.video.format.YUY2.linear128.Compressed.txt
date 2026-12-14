@@ -1,0 +1,40 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "YUY2.LINEAR128.COMPRESSED.640X480.raw",
+                "tileStatus": "YUY2.LINEAR128.COMPRESSED.640X480.ts",
+                "format": "YUY2",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "scale" : 0,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 1,
+                "compressionSize": 128,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "c1d00cd3b588b769d86e94d2a77a9d24"
+            }
+        }
+    }
+}}

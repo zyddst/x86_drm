@@ -1,0 +1,60 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "RGB888_linear_781X488.bmp",
+                "format": "RGB888",
+                "tiling": "LINEAR",
+                "imageWidth": 781,
+                "imageHeight": 488,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 781,
+                "brY": 488,
+                "rotation": "0",
+                "transparency": 0,
+                "colorKey": 0,
+                "colorKeyHigh": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "background": {
+            "0":{
+                "backgroundEnable": 1,
+                "bgColor": 0xFF00FF00,
+                "displayId": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "CUSTOMIZED",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x8abcd2",
+                "fullCrcGolden1": "0x651de3ea",
+                "fullCrcGolden2": "0xe5a836ea",
+                "fullCrcGolden3": "0x458bdfea",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "604596aaae5427ba10280ac349040ecb",
+                "hactive": 800,
+                "vactive": 585,
+                "hsync_start": 882,
+                "hsync_end": 885,
+                "vsync_start": 607,
+                "vsync_end": 505,
+                "htotal": 928,
+                "vtotal": 630
+            }
+        }
+    }
+}}

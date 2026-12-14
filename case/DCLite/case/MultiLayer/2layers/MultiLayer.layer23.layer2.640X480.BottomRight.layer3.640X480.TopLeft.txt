@@ -1,0 +1,64 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "2":{
+                "layerEnable": 1,
+                "resource": "rects_640x480_BLUE_ALPHA_0x80_A8R8G8B8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 384,
+                "tlY": 288,
+                "brX": 1024,
+                "brY": 768,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 2,
+                "display": 0
+            },
+            "3":{
+                "layerEnable": 1,
+                "resource": "rects_640x480_RED_ALPHA_0x80_A8R8G8B8.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 3,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1024X768@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x8ecff902",
+                "fullCrcGolden1": "0x9dcea88f",
+                "fullCrcGolden2": "0x979116b1",
+                "fullCrcGolden3": "0x50142c18",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "55636058d4bf0cf658190fe960b401be"
+            }
+        }
+    }
+}}

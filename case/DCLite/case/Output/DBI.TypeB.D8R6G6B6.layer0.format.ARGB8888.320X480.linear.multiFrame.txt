@@ -1,0 +1,104 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "formatARGB8888_LINEAR_320x480_01.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 320,
+                "imageHeight": 480,
+                "clearEnable": 1,
+                "clearValue": "0xFF0000FF",
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 320,
+                "brY": 480,
+                "transparency": 0,
+                "colorKey": "0x0",
+                "colorKeyHigh": "0x0",
+                "blendEnable": 0,
+                "zorder": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "ditherEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "320X480@60",
+                "displayType": "DBI",
+                "displayFormat": "D8R6G6B6",
+                "dbiType": "DBI_B"
+            }
+        }
+    },
+   "1": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "formatARGB8888_LINEAR_320x480_01.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 320,
+                "imageHeight": 480,
+                "clearEnable": 1,
+                "clearValue": "0xFFFF0000",
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 320,
+                "brY": 480,
+                "transparency": 0,
+                "colorKey": "0x0",
+                "colorKeyHigh": "0x0",
+                "blendEnable": 0,
+                "zorder": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "ditherEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "320X480@60",
+                "displayType": "DBI",
+                "displayFormat": "D8R6G6B6",
+                "dbiType": "DBI_B"
+            }
+        }
+    },
+   "2": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "formatARGB8888_LINEAR_320x480_01.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 320,
+                "imageHeight": 480,
+                "clearEnable": 1,
+                "clearValue": "0xFF00FF00",
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 320,
+                "brY": 480,
+                "transparency": 0,
+                "colorKey": "0x0",
+                "colorKeyHigh": "0x0",
+                "blendEnable": 0,
+                "zorder": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "ditherEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "320X480@60",
+                "displayType": "DBI",
+                "displayFormat": "D8R6G6B6",
+                "dbiType": "DBI_B"
+            }
+        }
+    }
+}}

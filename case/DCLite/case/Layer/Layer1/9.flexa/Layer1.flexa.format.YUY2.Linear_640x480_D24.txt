@@ -1,0 +1,49 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "1":{
+                "layerEnable": 1,
+                "resource": "zero2_YUY2_640X480_Linear.vimg",
+                "flexa": {
+                  "flexa_enable": 1,
+                  "stream_id": 1,
+                  "consumer_id": 0,
+                  "seg_num": 1
+                },
+                "format": "YUY2",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x3bd29ea4",
+                "fullCrcGolden1": "0x84109b2d",
+                "fullCrcGolden2": "0xbb99d762",
+                "fullCrcGolden3": "0x2d6801ce",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "c1db3a92f8438f5b1639965cfdb85032"
+            }
+        }
+    }
+}}

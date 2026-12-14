@@ -1,0 +1,55 @@
+{"Frame":{
+    "0":{
+        "dualOs": {
+            "dualOsMode": "Configured"
+        },
+        "layer":{
+            "3":{
+                "layerEnable": 1,
+                "resource": "source_32.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 400,
+                "imageHeight": 400,
+                "scale": 1,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 0,
+                "display": 0
+            },
+            "1":{
+                "layerEnable": 1,
+                "resource": "Crew_NV12_1280x720_Linear.vimg",
+                "format": "NV12",
+                "tiling": "LINEAR",
+                "imageWidth": 1280,
+                "imageHeight": 720,
+                "scale": 1,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "zorder": 0,
+                "display": 1
+            }
+        },
+        "display":{
+            "0":{
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "c9f292febc2a541f75d4222d9843c758"
+            },
+            "1":{
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "b57c36a57d2dde2e2be1d16768fd8bea"
+            }
+        }
+    }
+}}

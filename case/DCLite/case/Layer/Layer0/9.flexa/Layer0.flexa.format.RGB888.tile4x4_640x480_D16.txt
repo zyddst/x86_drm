@@ -1,0 +1,49 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "RGB888_tile4x4_640x480.raw",
+                "flexa": {
+                  "flexa_enable": 1,
+                  "stream_id": 1,
+                  "consumer_id": 0,
+                  "seg_num": 1
+                },
+                "format": "RGB888",
+                "tiling": "TILE4X4",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D16",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x3bd29ea4",
+                "fullCrcGolden1": "0x84ff84bb",
+                "fullCrcGolden2": "0xceec81ae",
+                "fullCrcGolden3": "0xa4c7600f",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "5680bfe735a24064ef9af8c44af59b43"
+            }
+        }
+    }
+}}

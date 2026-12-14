@@ -1,0 +1,186 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "4":{
+                "layerEnable": 1,
+                "resource": "zero2_ARGB8_rotation_180.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 4,
+                "display": 0
+            },
+            "5":{
+                "layerEnable": 1,
+                "resource": "rotation.FLIP_Y.A8R8G8B8.LINEAR.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 5,
+                "display": 1
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640x480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "3383e5699a0e4a3f887d8fc25f9235db"
+            },
+			"1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640x480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "cf3215c32c51dcf534ad84352ca37036"
+            }
+        }
+    },
+    "1": {
+        "layer": {
+            "4":{
+                "layerEnable": 0,
+                "resource": "zero2_ARGB8_rotation_180.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 4,
+                "display": 0
+            },
+            "5":{
+                "layerEnable": 0,
+                "resource": "rotation.FLIP_Y.A8R8G8B8.LINEAR.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 5,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640x480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "cf2ef71f4a9e90c2f6013ba3b2257ed2"
+            },
+			"1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640x480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "cf2ef71f4a9e90c2f6013ba3b2257ed2"
+            }
+        }
+    },
+    "2": {
+        "layer": {
+            "4":{
+                "layerEnable": 1,
+                "resource": "zero2_ARGB8_rotation_180.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 4,
+                "display": 1
+            },
+            "5":{
+                "layerEnable": 1,
+                "resource": "rotation.FLIP_Y.A8R8G8B8.LINEAR.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 5,
+                "display": 1
+            }
+        },
+        "display": {
+			"1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640x480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "cf3215c32c51dcf534ad84352ca37036"
+            }
+        }
+    }
+}}

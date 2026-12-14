@@ -1,0 +1,68 @@
+{"Frame":{
+    "0":{
+        "dualOs": {
+            "dualOsMode": "Default",
+            "DefaultMode": "Mode0"
+        },
+        "layer":{
+            "3":{
+                "layerEnable": 1,
+                "resource": "Crew_NV12_1280x720_Linear.vimg",
+                "format": "NV12",
+                "tiling": "LINEAR",
+                "imageWidth": 1280,
+                "imageHeight": 720,
+                "scale": 1,
+                "tlX": 0,
+                "tlY": 600,
+                "brX": 640,
+                "brY": 1080,
+                "zorder": 0,
+                "display": 0
+            },
+            "4":{
+                "layerEnable": 1,
+                "resource": "A8R8G8B8_SupertileY_480x640.raw",
+                "format": "ARGB8888",
+                "tiling": "SUPERTILEY",
+                "imageWidth": 480,
+                "imageHeight": 640,
+                "rotation": "90",
+                "tlX": 640,
+                "tlY": 0,
+                "brX": 1280,
+                "brY": 480,
+                "zorder": 1,
+                "display": 0
+            },
+            "5":{
+                "layerEnable": 1,
+                "resource": "VIV_Background_1280_720.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 1280,
+                "imageHeight": 720,
+                "roiEnable": 1,
+                "roiX": 320,
+                "roiY": 120,
+                "roiW": 640,
+                "roiH": 480,
+                "tlX": 1280,
+                "tlY": 600,
+                "brX": 1920,
+                "brY": 1080,
+                "zorder": 2,
+                "display": 0
+            }
+        },
+        "display":{
+            "0":{
+                "displayEnable": 1,
+                "displaySize": "1920X1080@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "81e9da05ea91c7c9ea2d645edbfb33ef"
+            }
+        }
+    }
+}}

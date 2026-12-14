@@ -1,0 +1,40 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "4":{
+                "layerEnable": 1,
+                "resource": "XRGB8.SUPERTILEY.COMPRESSED.2160.4096.raw",
+                "tileStatus": "XRGB8.SUPERTILEY.COMPRESSED.2160.4096.ts",
+                "format": "XRGB8888",
+                "tiling": "SUPERTILEY",
+                "imageWidth": 2160,
+                "imageHeight": 4096,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 4096,
+                "brY": 2160,
+                "scale" : 0,
+                "rotation": "90",
+                "transparency": 0,
+                "decompressEnable": 1,
+                "compressionSize": 128,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "4096X2160@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "1e0ce7dcac621f2854837e77cfd9466b"
+            }
+        }
+    }
+}}

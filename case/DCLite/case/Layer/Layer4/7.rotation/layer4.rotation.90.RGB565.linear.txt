@@ -1,0 +1,43 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "4":{
+                "layerEnable": 1,
+                "resource": "zero2_R5G6B5.bmp",
+                "format": "RGB565",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "rotation": "90",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 1
+            }
+        },
+        "display": {
+            "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "480X800@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0xb2f36818",
+                "fullCrcGolden1": "0xc68a8ad5",
+                "fullCrcGolden2": "0xf242b6d",
+                "fullCrcGolden3": "0x8452c4f4",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "5e121adb13047f8d82dc70f71ff02ddb"
+            }
+        }
+    }
+}}

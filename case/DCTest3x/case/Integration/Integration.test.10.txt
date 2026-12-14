@@ -1,0 +1,75 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "0":{
+                "layerEnable": 1,
+                "resource": "ARGB8.SUPERTILEX.COMPRESSED.4096.2160.raw",
+                "tileStatus": "ARGB8.SUPERTILEX.COMPRESSED.4096.2160.ts",
+                "format": "ARGB8888",
+                "tiling": "SUPERTILEX",
+                "imageWidth": 4096,
+                "imageHeight": 2160,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 4096,
+                "brY": 2160,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 1,
+                "compressionSize": 128,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            },
+            "3":{
+                "layerEnable": 1,
+                "resource": "00096_32bpp_formatARGB8888_2560x1600_LINEAR.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 2560,
+                "imageHeight": 1600,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 3840,
+                "brY": 2160,
+                "scale" : 1,
+                "filterTap" : "FILTER_H3_V3",
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 1,
+                "compressionSize": 128,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 3,
+                "display": 1
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "4096X2160@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "wbFormat": "ARGB8888",
+                "wbPosition": "AFTER_PQ",
+                "golden": "c26ef192d9198c75839d5ac6e7b69b31"
+            },
+            "1":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "3840X2160@30",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "wbFormat": "ARGB8888",
+                "wbPosition": "AFTER_PQ",
+                "golden": "4c6553e125dfe5568ed8a7880308979a"
+            }
+        }
+    }
+}}

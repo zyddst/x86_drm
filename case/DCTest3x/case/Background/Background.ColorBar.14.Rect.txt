@@ -1,0 +1,135 @@
+{"Frame": {
+    "0": {
+        "background": {
+            "0":{
+                "backgroundEnable": 1,
+                "bgColor": 0xFF00FF00,
+                "display": 0,
+                "colorbar": {
+                   "0":{
+                       "colorbarEnable": 1,
+                       "tlX": 0,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF000000
+                    },
+                   "1":{
+                       "colorbarEnable": 1,
+                       "tlX": 40,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFFFEBCD
+                    },
+                   "2":{
+                       "colorbarEnable": 1,
+                       "tlX": 80,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF0000FF
+                    },
+                   "3":{
+                       "colorbarEnable": 1,
+                       "tlX": 120,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF8A2BE2
+                    },
+                   "4":{
+                       "colorbarEnable": 1,
+                       "tlX": 160,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFA52A2A
+                    },
+                    "5":{
+                       "colorbarEnable": 1,
+                       "tlX": 200,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFDEB887
+                    },
+                    "6":{
+                       "colorbarEnable": 1,
+                       "tlX": 240,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF5F9EA0
+                    },
+                    "7":{
+                       "colorbarEnable": 1,
+                       "tlX": 280,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF7FFF00
+                    },
+                    "8":{
+                       "colorbarEnable": 1,
+                       "tlX": 320,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFD2691E
+                    },
+                    "9":{
+                       "colorbarEnable": 1,
+                       "tlX": 360,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFFF7F50
+                    },
+                    "10":{
+                       "colorbarEnable": 1,
+                       "tlX": 400,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF6495ED
+                    },
+                    "11":{
+                       "colorbarEnable": 1,
+                       "tlX": 440,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFFFF8DC
+                    },
+                    "12":{
+                       "colorbarEnable": 1,
+                       "tlX": 480,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFFDC143C
+                    },
+                    "13":{
+                       "colorbarEnable": 1,
+                       "tlX": 520,
+                       "tly": 0,
+                       "w": 40,
+                       "h": 480,
+                       "color": 0xFF00FFFF
+                    }
+                }
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "e2dc092757e80a0b4d5829f22d8e2d82"
+            }
+        }
+    }
+}}

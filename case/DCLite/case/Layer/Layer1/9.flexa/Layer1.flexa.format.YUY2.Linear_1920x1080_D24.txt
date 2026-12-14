@@ -1,0 +1,49 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "1":{
+                "layerEnable": 1,
+                "resource": "YUY2.LINEAR.1920x1080.raw",
+                "flexa": {
+                  "flexa_enable": 1,
+                  "stream_id": 1,
+                  "consumer_id": 0,
+                  "seg_num": 1
+                },
+                "format": "YUY2",
+                "tiling": "LINEAR",
+                "imageWidth": 1920,
+                "imageHeight": 1080,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 1920,
+                "brY": 1080,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "1920X1080@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x7de91d1a",
+                "fullCrcGolden1": "0x31a889c5",
+                "fullCrcGolden2": "0x2c50df17",
+                "fullCrcGolden3": "0xaee222c9",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "c78d755023c06ee0df12dc80571a883e"
+            }
+        }
+    }
+}}

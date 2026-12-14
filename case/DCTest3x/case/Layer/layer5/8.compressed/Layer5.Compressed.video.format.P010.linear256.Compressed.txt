@@ -1,0 +1,41 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "5":{
+                "layerEnable": 1,
+                "resource": "P010.Raster.COMPRESSED.raw",
+                "tileStatus": "P010.Raster.COMPRESSED.y.ts",
+                "tileStatus1": "P010.Raster.COMPRESSED.uv.ts",
+                "format": "P010",
+                "tiling": "LINEAR",
+                "imageWidth": 640,
+                "imageHeight": 480,
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 640,
+                "brY": 480,
+                "scale" : 0,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 1,
+                "compressionSize": 256,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "golden": "7eb5d25a18402e698433c8fe37d989b3"
+            }
+        }
+    }
+}}

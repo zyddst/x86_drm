@@ -1,0 +1,53 @@
+{"Frame": {
+    "0": {
+        "layer": {
+            "1":{
+                "layerEnable": 1,
+                "resource": "source_32.bmp",
+                "format": "ARGB8888",
+                "tiling": "LINEAR",
+                "imageWidth": 400,
+                "imageHeight": 400,
+                "scale" : 1,
+                "scaleCoreNum": 0,
+                "filterTap": "FILTER_H2_V2",
+                "tlX": 0,
+                "tlY": 0,
+                "brX": 400,
+                "brY": 400,
+                "scaleDstWidth": 640,
+                "scaleDstHeight":480,
+                "cropEnable": 1,
+                "cropX": 20,
+                "cropY": 40,
+                "cropW": 600,
+                "cropH": 400,
+                "rotation": "0",
+                "transparency": 0,
+                "decompressEnable": 0,
+                "roiEnable": 0,
+                "blendEnable": 0,
+                "ditherEnable": 0,
+                "degammaEnable": 0,
+                "zorder": 0,
+                "display": 0
+            }
+        },
+        "display": {
+            "0":{
+                "gammaEnable": 0,
+                "displayEnable": 1,
+                "displaySize": "640X480@60",
+                "displayType": "DPI",
+                "displayFormat": "D24",
+                "fullCrcEnable": 1,
+                "fullCrcGolden0": "0x3bd29ea4",
+                "fullCrcGolden1": "0xd103eba5",
+                "fullCrcGolden2": "0x9d08e9b7",
+                "fullCrcGolden3": "0xf85321f4",
+                "fullCrcPosition": "CRC_OUTPUT",
+                "golden": "a565db951f559bc4b136ca84f786d895"
+            }
+        }
+    }
+}}
