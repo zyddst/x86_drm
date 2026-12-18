@@ -1,0 +1,1454 @@
+[  156.627389] vs_dc_splice_compute_config, vs_crtc_state->splice_crtc_mask: 0x0, dc_info->splice_version: 0
+[  156.627393] vs_dc_splice_compute_config, vs_crtc_state->splice_crtc_mask: 0x0, dc_info->splice_version: 0
+[  156.627394] vs_dc_vrr_compute_config: vs_crtc_state->vrr vmin: 2237, vmax: 2796, enable: 0
+[  156.627396] vs_dc_splice_compute_config, vs_crtc_state->splice_crtc_mask: 0x0, dc_info->splice_version: 0
+[  156.627396] vs_dc_vrr_compute_config: vs_crtc_state->vrr vmin: 2237, vmax: 2796, enable: 0
+[  156.627400] vs_atomic_helper_check_plane_state, [PLANE:130:Layer0] plane_state->visible: 1
+[  156.627401] vs_atomic_helper_check_plane_state, [PLANE:154:Layer1] plane_state->visible: 1
+[  156.627402] vs_atomic_helper_check_plane_state, [PLANE:178:Layer2] plane_state->visible: 1
+[  156.627403] vs_atomic_helper_check_plane_state, [PLANE:198:Layer3] plane_state->visible: 1
+[  156.627404] vs_atomic_helper_check_plane_state, [PLANE:218:Layer4] plane_state->visible: 1
+[  156.627406] vs_dc_check_display: panel scale enable: 0
+[  156.627406] vs_dc_check_display: panel scale enable: 0
+[  156.627407] vs_dc_check_display: panel scale enable: 0
+[  156.627414] display_set_mode: display 0 is setting panel mode
+[  156.627415] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6344, 0x00000004].
+[  156.627416] dc_write_immediate: 0x000c6000 = 0x00000000
+[  156.627417] dc_write_immediate: 0x000c7000 = 0x00000000
+[  156.627417] dc_write_immediate: 0x000c8000 = 0x00000000
+[  156.627418] dc_write_immediate: 0x000c9000 = 0x00000000
+[  156.627418] dc_write_immediate: 0x000ca000 = 0x00000000
+[  156.627419] dc_write_immediate: 0x000cb000 = 0x00000000
+[  156.627420] dc_write_immediate: 0x000ce000 = 0x00000000
+[  156.627420] dc_write_immediate: 0x000cf000 = 0x00000000
+[  156.627421] dc_write_immediate: 0x000d0000 = 0x00000000
+[  156.627421] dc_write_immediate: 0x000d1000 = 0x00000000
+[  156.627422] dc_write_immediate: 0x000d2000 = 0x00000000
+[  156.627422] dc_write_immediate: 0x000d3000 = 0x00000000
+[  156.627423] dc_write: 0x000b62b8 = 0x00000001
+[  156.627426] dc_write: 0x0008c028 = 0x00000000
+[  156.627426] vs_dpu_reg_cache_update, entry_count: 1, [0x000b609c, 0x00000000].
+[  156.627427] dc_write: 0x000b60ac = 0x000004d0
+[  156.627428] dc_write: 0x000b60a8 = 0x000007a8
+[  156.627429] dc_write: 0x000b60a4 = 0x00002d00
+[  156.627430] dc_write: 0x000b60a0 = 0x000002d8
+[  156.627431] vs_dpu_reg_cache_update, entry_count: 2, [0x000b60b0, 0x00000001].
+[  156.627432] dc_write: 0x000b60c0 = 0x0000000a
+[  156.627432] dc_write: 0x000b60bc = 0x0000001b
+[  156.627433] dc_write: 0x000b60b8 = 0x00000870
+[  156.627434] dc_write: 0x000b60b4 = 0x00000003
+[  156.627434] dc_write: 0x000909cc = 0x00002d00
+[  156.627435] dc_write: 0x000909d0 = 0x00000870
+[  156.627436] vs_dpu_reg_cache_update, entry_count: 3, [0x000b6088, 0x00000024].
+[  156.627634] dc_read: 0x000b60e8 = 0x00000000
+[  156.627635] dc_read: 0x000b60e8 = 0x00000000
+[  156.627640] dc_read_immediate: 0x00083460 = 0x00000000
+[  156.627641] dc_write_immediate: 0x00083460 = 0x00000007
+[  156.627649] dc_read_immediate: 0x00080004 = 0x00000000
+[  156.627649] dc_write_immediate: 0x00080004 = 0x00000020
+[  156.627650] dc_read: 0x000b60e8 = 0x00000000
+[  156.627650] display_set_mode: display 1 is setting panel mode
+[  156.627651] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6724, 0x00000005].
+[  156.627651] dc_write_immediate: 0x000c6000 = 0x00000001
+[  156.627652] dc_write_immediate: 0x000c7000 = 0x00000001
+[  156.627652] dc_write_immediate: 0x000c8000 = 0x00000001
+[  156.627653] dc_write_immediate: 0x000c9000 = 0x00000001
+[  156.627653] dc_write_immediate: 0x000ca000 = 0x00000001
+[  156.627654] dc_write_immediate: 0x000cb000 = 0x00000001
+[  156.627654] dc_write_immediate: 0x000ce000 = 0x00000001
+[  156.627655] dc_write_immediate: 0x000cf000 = 0x00000001
+[  156.627655] dc_write_immediate: 0x000d0000 = 0x00000001
+[  156.627656] dc_write_immediate: 0x000d1000 = 0x00000001
+[  156.627656] dc_write_immediate: 0x000d2000 = 0x00000001
+[  156.627657] dc_write_immediate: 0x000d3000 = 0x00000001
+[  156.627657] dc_write: 0x000b6698 = 0x00000001
+[  156.627658] dc_write: 0x0009c028 = 0x00000000
+[  156.627659] vs_dpu_reg_cache_update, entry_count: 1, [0x000b647c, 0x00000000].
+[  156.627659] dc_write: 0x000b648c = 0x000001a0
+[  156.627660] dc_write: 0x000b6488 = 0x000002e0
+[  156.627660] dc_write: 0x000b6484 = 0x00000f00
+[  156.627661] dc_write: 0x000b6480 = 0x00000140
+[  156.627662] vs_dpu_reg_cache_update, entry_count: 2, [0x000b6490, 0x00000001].
+[  156.627662] dc_write: 0x000b64a0 = 0x00000005
+[  156.627663] dc_write: 0x000b649c = 0x00000045
+[  156.627663] dc_write: 0x000b6498 = 0x00000870
+[  156.627664] dc_write: 0x000b6494 = 0x00000003
+[  156.627664] dc_write: 0x000a09cc = 0x00000f00
+[  156.627665] dc_write: 0x000a09d0 = 0x00000870
+[  156.627665] vs_dpu_reg_cache_update, entry_count: 3, [0x000b6468, 0x00000024].
+[  156.627870] dc_read: 0x000b64c8 = 0x00000000
+[  156.627870] dc_read: 0x000b64c8 = 0x00000000
+[  156.627876] dc_read_immediate: 0x00083748 = 0x00000000
+[  156.627876] dc_write_immediate: 0x00083748 = 0x00000007
+[  156.627884] dc_read_immediate: 0x00080004 = 0x00000020
+[  156.627884] dc_write_immediate: 0x00080004 = 0x00000020
+[  156.627885] dc_read: 0x000b64c8 = 0x00000000
+[  156.627885] display_set_mode: display 2 is setting panel mode
+[  156.627886] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6b04, 0x00000006].
+[  156.627886] dc_write_immediate: 0x000c6000 = 0x00000002
+[  156.627887] dc_write_immediate: 0x000c7000 = 0x00000002
+[  156.627887] dc_write_immediate: 0x000c8000 = 0x00000002
+[  156.627888] dc_write_immediate: 0x000c9000 = 0x00000002
+[  156.627888] dc_write_immediate: 0x000ca000 = 0x00000002
+[  156.627888] dc_write_immediate: 0x000cb000 = 0x00000002
+[  156.627889] dc_write_immediate: 0x000ce000 = 0x00000002
+[  156.627889] dc_write_immediate: 0x000cf000 = 0x00000002
+[  156.627890] dc_write_immediate: 0x000d0000 = 0x00000002
+[  156.627890] dc_write_immediate: 0x000d1000 = 0x00000002
+[  156.627891] dc_write_immediate: 0x000d2000 = 0x00000002
+[  156.627891] dc_write_immediate: 0x000d3000 = 0x00000002
+[  156.627892] dc_write: 0x000b6a78 = 0x00000001
+[  156.627892] dc_write: 0x000ac010 = 0x00000000
+[  156.627893] vs_dpu_reg_cache_update, entry_count: 1, [0x000b685c, 0x00000000].
+[  156.627894] dc_write: 0x000b686c = 0x000001a0
+[  156.627894] dc_write: 0x000b6868 = 0x000002e0
+[  156.627895] dc_write: 0x000b6864 = 0x00000f00
+[  156.627896] dc_write: 0x000b6860 = 0x00000140
+[  156.627896] vs_dpu_reg_cache_update, entry_count: 2, [0x000b6870, 0x00000001].
+[  156.627897] dc_write: 0x000b6880 = 0x00000005
+[  156.627897] dc_write: 0x000b687c = 0x00000045
+[  156.627898] dc_write: 0x000b6878 = 0x00000870
+[  156.627898] dc_write: 0x000b6874 = 0x00000003
+[  156.627899] dc_write: 0x000ac5e4 = 0x00000f00
+[  156.627899] dc_write: 0x000ac5e8 = 0x00000870
+[  156.627900] vs_dpu_reg_cache_update, entry_count: 3, [0x000b6848, 0x00000024].
+[  156.628106] dc_read: 0x000b68a8 = 0x00000000
+[  156.628106] dc_read: 0x000b68a8 = 0x00000000
+[  156.628112] dc_read_immediate: 0x00083a30 = 0x00000000
+[  156.628112] dc_write_immediate: 0x00083a30 = 0x00000007
+[  156.628120] dc_read_immediate: 0x00080004 = 0x00000020
+[  156.628121] dc_write_immediate: 0x00080004 = 0x00000020
+[  156.628121] dc_read: 0x000b68a8 = 0x00000000
+[  156.628128] dc_read_immediate: 0x000b5080 = 0x00000000
+[  156.628129] dc_write_immediate: 0x000b5080 = 0x00000000
+[  156.628129] wb_set_fb_v2: set post wb 0 fb
+[  156.628136] dc_read_immediate: 0x00082e94 = 0x00000000
+[  156.628137] dc_write_immediate: 0x00082e94 = 0x00000003
+[  156.628145] dc_read: 0x000b50a4 = 0x00000000
+[  156.628145] dc_write: 0x000b50a4 = 0x00000000
+[  156.628145] dc_write: 0x000b50ac = 0x00000000
+[  156.628146] dc_write: 0x000b5088 = 0x00003c00
+[  156.628147] dc_write: 0x000b5120 = 0x00000000
+[  156.628147] dc_write: 0x000b5124 = 0x00000000
+[  156.628148] dc_write: 0x000b508c = 0x04800000
+[  156.628149] dc_write: 0x000b5090 = 0x00000001
+[  156.628149] dc_write: 0x000b5110 = 0x00000000
+[  156.628150] dc_write: 0x000b5114 = 0x00000000
+[  156.628150] dc_write: 0x000b5118 = 0x00000000
+[  156.628151] dc_write: 0x000b511c = 0x00000000
+[  156.628151] dc_write: 0x000b5084 = 0x00000001
+[  156.628152] dc_write_immediate: 0x000c5dc0 = 0x00000002
+[  156.628176] dc_read_immediate: 0x000b5840 = 0x00000000
+[  156.628176] dc_write_immediate: 0x000b5840 = 0x00000000
+[  156.628176] wb_set_fb_v2: set post wb 1 fb
+[  156.628184] dc_read_immediate: 0x0008317c = 0x00000000
+[  156.628184] dc_write_immediate: 0x0008317c = 0x00000003
+[  156.628185] dc_write_immediate: 0x000b5000 = 0x00000001
+[  156.628194] dc_read: 0x000b5864 = 0x00000000
+[  156.628194] dc_write: 0x000b5864 = 0x00000000
+[  156.628195] dc_write: 0x000b586c = 0x00000000
+[  156.628195] dc_write: 0x000b5848 = 0x00003c00
+[  156.628196] dc_write: 0x000b58e0 = 0x00000000
+[  156.628196] dc_write: 0x000b58e4 = 0x00000000
+[  156.628197] dc_write: 0x000b584c = 0x06800000
+[  156.628197] dc_write: 0x000b5850 = 0x00000001
+[  156.628198] dc_write: 0x000b58d0 = 0x00000000
+[  156.628199] dc_write: 0x000b58d4 = 0x00000000
+[  156.628199] dc_write: 0x000b58d8 = 0x00000000
+[  156.628199] dc_write: 0x000b58dc = 0x00000000
+[  156.628200] dc_write: 0x000b5844 = 0x00000001
+[  156.628201] dc_write_immediate: 0x000c5ee0 = 0x00000007
+[  156.628201] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  156.628202] update_display_std_splice: display0 splice: 0, enable: 0
+[  156.628203] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  156.628203] update_display_std_splice: display1 splice: 0, enable: 0
+[  156.628204] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  156.628205] update_display_std_splice: display2 splice: 0, enable: 0
+[  156.628207] get_roi_image_width : width: 3840, height: 2160.
+[  156.628208] get_roi_image_width : width: 3840, height: 2160.
+[  156.628209] get_roi_image_width : width: 3840, height: 2160.
+[  156.628211] get_roi_image_width : width: 640, height: 720.
+[  156.628212] get_roi_image_width : width: 640, height: 720.
+[  156.628225] dc_read_immediate: 0x00010000 = 0x00000000
+[  156.628225] dc_write_immediate: 0x00010000 = 0x00000000
+[  156.628233] dc_read_immediate: 0x0001c000 = 0x00000000
+[  156.628233] dc_write_immediate: 0x0001c000 = 0x00000000
+[  156.628241] dc_read_immediate: 0x000b5080 = 0x00000000
+[  156.628241] dc_write_immediate: 0x000b5080 = 0x00000000
+[  156.628249] dc_read_immediate: 0x0008c000 = 0x00000000
+[  156.628250] dc_write_immediate: 0x0008c000 = 0x00000000
+[  156.628257] dc_read_immediate: 0x000b6270 = 0x00000000
+[  156.628258] dc_write_immediate: 0x000b6270 = 0x00000000
+[  156.628258] vs_dpu_reg_cache_update, entry_count: 4, [0x000c6000, 0x00000000].
+[  156.628259] dc_write: 0x0001002c = 0x08800000
+[  156.628260] dc_write: 0x00010030 = 0x00000001
+[  156.628260] dc_write: 0x00010034 = 0x00000000
+[  156.628261] dc_write: 0x00010038 = 0x00000000
+[  156.628261] dc_write: 0x0001003c = 0x00000000
+[  156.628262] dc_write: 0x00010040 = 0x00000000
+[  156.628263] dc_write: 0x00010044 = 0x00003c00
+[  156.628263] dc_write: 0x00010048 = 0x00000000
+[  156.628264] dc_write: 0x0001004c = 0x00000000
+[  156.628264] dc_write: 0x0001005c = 0x08700f00
+[  156.628284] dc_read: 0x00010088 = 0x00000008
+[  156.628285] dc_write: 0x00010e08 = 0x00000000
+[  156.628286] dc_write: 0x00010088 = 0x00000009
+[  156.628286] dc_write: 0x000d6000 = 0x00000000
+[  156.628297] dc_read: 0x0001028c = 0x00000010
+[  156.628297] dc_write: 0x0001028c = 0x00000010
+[  156.628298] dc_read: 0x00010088 = 0x00000009
+[  156.628298] dc_write: 0x00010088 = 0x00000009
+[  156.628299] dc_write: 0x0001029c = 0x00000000
+[  156.628299] dc_write: 0x000102a0 = 0x08700f00
+[  156.628311] dc_read: 0x000d6004 = 0x00000000
+[  156.628311] dc_write: 0x000d6004 = 0x00000000
+[  156.628312] dc_write: 0x00010290 = 0x00000000
+[  156.628312] dc_write: 0x00010288 = 0x00000000
+[  156.628313] vs_dpu_reg_cache_update, entry_count: 5, [0x000c9000, 0x00000000].
+[  156.628313] dc_write: 0x0001c02c = 0x0e800000
+[  156.628314] dc_write: 0x0001c030 = 0x00000001
+[  156.628314] dc_write: 0x0001c034 = 0x00000000
+[  156.628315] dc_write: 0x0001c038 = 0x00000000
+[  156.628316] dc_write: 0x0001c03c = 0x00000000
+[  156.628316] dc_write: 0x0001c040 = 0x00000000
+[  156.628317] dc_write: 0x0001c044 = 0x00001400
+[  156.628317] dc_write: 0x0001c048 = 0x00000000
+[  156.628318] dc_write: 0x0001c04c = 0x00000000
+[  156.628318] dc_write: 0x0001c05c = 0x02d00500
+[  156.628342] dc_read: 0x0001c088 = 0x00000000
+[  156.628342] dc_write: 0x0001ce08 = 0x00000000
+[  156.628343] dc_write: 0x0001c088 = 0x00000001
+[  156.628343] dc_write: 0x000d9000 = 0x00000003
+[  156.628354] dc_read: 0x0001c28c = 0x00000010
+[  156.628354] dc_write: 0x0001c28c = 0x00000010
+[  156.628355] dc_write: 0x0001c29c = 0x00000c80
+[  156.628355] dc_write: 0x0001c2a0 = 0x02d00500
+[  156.628366] dc_read: 0x000d9004 = 0x00000000
+[  156.628366] dc_write: 0x000d9004 = 0x00000000
+[  156.628367] dc_write: 0x0001c290 = 0x00000000
+[  156.628367] dc_write: 0x0001c288 = 0x00000000
+[  156.628368] dc_read: 0x0001c28c = 0x00000010
+[  156.628369] dc_write: 0x0001c28c = 0x00000011
+[  156.628369] dc_write: 0x0001c294 = 0x00000000
+[  156.628370] dc_write: 0x0001c298 = 0x02d00280
+[  156.628370] dc_write: 0x0001c29c = 0x00000c80
+[  156.628371] dc_write: 0x0001c2a0 = 0x02d00280
+[  156.628372] dc_write_immediate: 0x000b60f4 = 0x00000000
+[  156.628373] blender_dither_config_hw: display 0 is setting panel bld dither
+[  156.628389] dc_read: 0x0008981c = 0x00000000
+[  156.628390] dc_write: 0x0008981c = 0x00000000
+[  156.628390] vs_dpu_reg_cache_update, entry_count: 6, [0x000b6344, 0x00000004].
+[  156.628391] dc_write: 0x000909cc = 0x00000f00
+[  156.628391] dc_write: 0x000909d0 = 0x00000870
+[  156.628392] vs_dpu_reg_cache_update, entry_count: 4, [0x000b6724, 0x00000004].
+[  156.628393] dc_write: 0x000a09cc = 0x00000f00
+[  156.628393] dc_write: 0x000a09d0 = 0x00000870
+[  156.628394] vs_dpu_reg_cache_update, entry_count: 4, [0x000b6b04, 0x00000004].
+[  156.628394] dc_write: 0x000ac5e4 = 0x00000f00
+[  156.628395] dc_write: 0x000ac5e8 = 0x00000870
+[  156.628409] dc_read_immediate: 0x00010000 = 0x00000000
+[  156.628409] dc_write_immediate: 0x00010000 = 0x00000001
+[  156.628417] dc_read_immediate: 0x0001c000 = 0x00000000
+[  156.628418] dc_write_immediate: 0x0001c000 = 0x00000001
+[  156.628425] dc_read_immediate: 0x000b5080 = 0x00000000
+[  156.628426] dc_write_immediate: 0x000b5080 = 0x00000001
+[  156.628426] dc_write_immediate: 0x000b6650 = 0x00000001
+[  156.628435] dc_read_immediate: 0x0008c000 = 0x00000000
+[  156.628436] dc_write_immediate: 0x0008c000 = 0x00000001
+[  156.628443] dc_read_immediate: 0x000b6270 = 0x00000000
+[  156.628444] dc_write_immediate: 0x000b6270 = 0x00000001
+[  156.628444] vs_dc_commit_non_shadow_reg_cache: committing display 0 non shadow reg cache
+[  156.628445] vs_dpu_reg_cache_commit: i = 0, 0x000b6344 = 0x00000004
+[  156.628445] vs_dpu_reg_cache_commit: i = 1, 0x000b609c = 0x00000000
+[  156.628446] vs_dpu_reg_cache_commit: i = 2, 0x000b60b0 = 0x00000001
+[  156.628446] vs_dpu_reg_cache_commit: i = 3, 0x000b6088 = 0x00000024
+[  156.628447] vs_dpu_reg_cache_commit: i = 4, 0x000c6000 = 0x00000000
+[  156.628447] vs_dpu_reg_cache_commit: i = 5, 0x000c9000 = 0x00000000
+[  156.628448] vs_dpu_reg_cache_commit: i = 6, 0x000b6344 = 0x00000004
+[  156.628449] dc_write_immediate: 0x000b6104 = 0x00000002
+[  156.628510] dc_read_immediate: 0x000c5014 = 0x00000000
+[  156.628515] dc_read_immediate: 0x000909bc = 0x00000000
+[  156.628516] display_id:0, output_id:0, dest:0, group mask:0x7 leader_id:2
+[  156.628522] dc_read_immediate: 0x00014000 = 0x00000000
+[  156.628522] dc_write_immediate: 0x00014000 = 0x00000000
+[  156.628530] dc_read_immediate: 0x00020000 = 0x00000000
+[  156.628531] dc_write_immediate: 0x00020000 = 0x00000000
+[  156.628538] dc_read_immediate: 0x000b5840 = 0x00000000
+[  156.628539] dc_write_immediate: 0x000b5840 = 0x00000000
+[  156.628546] dc_read_immediate: 0x0009c000 = 0x00000000
+[  156.628547] dc_write_immediate: 0x0009c000 = 0x00000000
+[  156.628554] dc_read_immediate: 0x000b6650 = 0x00000001
+[  156.628555] dc_write_immediate: 0x000b6650 = 0x00000000
+[  156.628555] vs_dpu_reg_cache_update, entry_count: 5, [0x000c7000, 0x00000001].
+[  156.628556] dc_write: 0x0001402c = 0x0a800000
+[  156.628556] dc_write: 0x00014030 = 0x00000001
+[  156.628557] dc_write: 0x00014034 = 0x00000000
+[  156.628558] dc_write: 0x00014038 = 0x00000000
+[  156.628558] dc_write: 0x0001403c = 0x00000000
+[  156.628559] dc_write: 0x00014040 = 0x00000000
+[  156.628559] dc_write: 0x00014044 = 0x00003c00
+[  156.628560] dc_write: 0x00014048 = 0x00000000
+[  156.628560] dc_write: 0x0001404c = 0x00000000
+[  156.628561] dc_write: 0x0001405c = 0x08700f00
+[  156.628582] dc_read: 0x00014088 = 0x00000008
+[  156.628582] dc_write: 0x00014e08 = 0x00000000
+[  156.628583] dc_write: 0x00014088 = 0x00000009
+[  156.628583] dc_write: 0x000d7000 = 0x00000001
+[  156.628594] dc_read: 0x0001428c = 0x00000010
+[  156.628594] dc_write: 0x0001428c = 0x00000010
+[  156.628595] dc_read: 0x00014088 = 0x00000009
+[  156.628595] dc_write: 0x00014088 = 0x00000009
+[  156.628596] dc_write: 0x0001429c = 0x00000000
+[  156.628596] dc_write: 0x000142a0 = 0x08700f00
+[  156.628608] dc_read: 0x000d7004 = 0x00000000
+[  156.628608] dc_write: 0x000d7004 = 0x00000000
+[  156.628609] dc_write: 0x00014290 = 0x00000000
+[  156.628609] dc_write: 0x00014288 = 0x00000000
+[  156.628610] vs_dpu_reg_cache_update, entry_count: 6, [0x000ca000, 0x00000001].
+[  156.628610] dc_write: 0x0002002c = 0x0ec00000
+[  156.628611] dc_write: 0x00020030 = 0x00000001
+[  156.628612] dc_write: 0x00020034 = 0x00000000
+[  156.628612] dc_write: 0x00020038 = 0x00000000
+[  156.628613] dc_write: 0x0002003c = 0x00000000
+[  156.628613] dc_write: 0x00020040 = 0x00000000
+[  156.628614] dc_write: 0x00020044 = 0x00001400
+[  156.628614] dc_write: 0x00020048 = 0x00000000
+[  156.628615] dc_write: 0x0002004c = 0x00000000
+[  156.628615] dc_write: 0x0002005c = 0x02d00500
+[  156.628639] dc_read: 0x00020088 = 0x00000000
+[  156.628639] dc_write: 0x00020e08 = 0x00000000
+[  156.628640] dc_write: 0x00020088 = 0x00000001
+[  156.628640] dc_write: 0x000da000 = 0x00000004
+[  156.628651] dc_read: 0x0002028c = 0x00000010
+[  156.628651] dc_write: 0x0002028c = 0x00000010
+[  156.628652] dc_write: 0x0002029c = 0x00000000
+[  156.628652] dc_write: 0x000202a0 = 0x02d00500
+[  156.628663] dc_read: 0x000da004 = 0x00000000
+[  156.628663] dc_write: 0x000da004 = 0x00000000
+[  156.628664] dc_write: 0x00020290 = 0x00000000
+[  156.628664] dc_write: 0x00020288 = 0x00000000
+[  156.628665] dc_read: 0x0002028c = 0x00000010
+[  156.628666] dc_write: 0x0002028c = 0x00000011
+[  156.628666] dc_write: 0x00020294 = 0x00000000
+[  156.628667] dc_write: 0x00020298 = 0x02d00280
+[  156.628667] dc_write: 0x0002029c = 0x00000000
+[  156.628668] dc_write: 0x000202a0 = 0x02d00280
+[  156.628668] dc_write_immediate: 0x000b64d4 = 0x00000000
+[  156.628669] blender_dither_config_hw: display 1 is setting panel bld dither
+[  156.628687] dc_read: 0x0008a01c = 0x00000000
+[  156.628687] dc_write: 0x0008a01c = 0x00000000
+[  156.628695] dc_read_immediate: 0x00014000 = 0x00000000
+[  156.628695] dc_write_immediate: 0x00014000 = 0x00000001
+[  156.628703] dc_read_immediate: 0x00020000 = 0x00000000
+[  156.628703] dc_write_immediate: 0x00020000 = 0x00000001
+[  156.628711] dc_read_immediate: 0x000b5840 = 0x00000000
+[  156.628711] dc_write_immediate: 0x000b5840 = 0x00000001
+[  156.628712] dc_write_immediate: 0x000b6650 = 0x00000001
+[  156.628721] dc_read_immediate: 0x0009c000 = 0x00000000
+[  156.628721] dc_write_immediate: 0x0009c000 = 0x00000001
+[  156.628729] dc_read_immediate: 0x000b6650 = 0x00000001
+[  156.628730] dc_write_immediate: 0x000b6650 = 0x00000001
+[  156.628730] vs_dc_commit_non_shadow_reg_cache: committing display 1 non shadow reg cache
+[  156.628730] vs_dpu_reg_cache_commit: i = 0, 0x000b6724 = 0x00000005
+[  156.628731] vs_dpu_reg_cache_commit: i = 1, 0x000b647c = 0x00000000
+[  156.628731] vs_dpu_reg_cache_commit: i = 2, 0x000b6490 = 0x00000001
+[  156.628732] vs_dpu_reg_cache_commit: i = 3, 0x000b6468 = 0x00000024
+[  156.628733] vs_dpu_reg_cache_commit: i = 4, 0x000b6724 = 0x00000004
+[  156.628733] vs_dpu_reg_cache_commit: i = 5, 0x000c7000 = 0x00000001
+[  156.628734] vs_dpu_reg_cache_commit: i = 6, 0x000ca000 = 0x00000001
+[  156.628734] dc_write_immediate: 0x000b6104 = 0x00000002
+[  156.628778] dc_read_immediate: 0x000c5014 = 0x00000000
+[  156.628783] dc_read_immediate: 0x000909bc = 0x00000000
+[  156.628784] display_id:1, output_id:1, dest:0, group mask:0x7 leader_id:2
+[  156.628785] dc_read: 0x000b64c8 = 0x00000000
+[  156.628790] dc_read_immediate: 0x00083748 = 0x00000007
+[  156.628790] dc_write_immediate: 0x00083748 = 0x00000000
+[  156.628798] dc_read_immediate: 0x00080004 = 0x00000020
+[  156.628799] dc_write_immediate: 0x00080004 = 0x00000000
+[  156.628897] dc_read_immediate: 0x00018000 = 0x00000000
+[  156.628898] dc_write_immediate: 0x00018000 = 0x00000000
+[  156.628906] dc_read_immediate: 0x000ac000 = 0x00000000
+[  156.628906] dc_write_immediate: 0x000ac000 = 0x00000000
+[  156.628914] dc_read_immediate: 0x000b6a30 = 0x00000000
+[  156.628914] dc_write_immediate: 0x000b6a30 = 0x00000000
+[  156.628915] vs_dpu_reg_cache_update, entry_count: 5, [0x000c8000, 0x00000002].
+[  156.628915] dc_write: 0x0001802c = 0x0c800000
+[  156.628916] dc_write: 0x00018030 = 0x00000001
+[  156.628917] dc_write: 0x00018034 = 0x00000000
+[  156.628917] dc_write: 0x00018038 = 0x00000000
+[  156.628918] dc_write: 0x0001803c = 0x00000000
+[  156.628919] dc_write: 0x00018040 = 0x00000000
+[  156.628919] dc_write: 0x00018044 = 0x00003c00
+[  156.628920] dc_write: 0x00018048 = 0x00000000
+[  156.628920] dc_write: 0x0001804c = 0x00000000
+[  156.628921] dc_write: 0x0001805c = 0x08700f00
+[  156.628941] dc_read: 0x00018088 = 0x00000000
+[  156.628941] dc_write: 0x00018e08 = 0x00000000
+[  156.628942] dc_write: 0x00018088 = 0x00000001
+[  156.628942] dc_write: 0x000d8000 = 0x00000002
+[  156.628953] dc_read: 0x0001828c = 0x00000010
+[  156.628954] dc_write: 0x0001828c = 0x00000010
+[  156.628954] dc_write: 0x0001829c = 0x00000000
+[  156.628955] dc_write: 0x000182a0 = 0x08700f00
+[  156.628965] dc_read: 0x000d8004 = 0x00000000
+[  156.628966] dc_write: 0x000d8004 = 0x00000000
+[  156.628966] dc_write: 0x00018290 = 0x00000000
+[  156.628967] dc_write: 0x00018288 = 0x00000000
+[  156.628968] dc_write_immediate: 0x000b68b4 = 0x00000000
+[  156.628968] blender_dither_config_hw: display 2 is setting panel bld dither
+[  156.628979] dc_read: 0x0008a81c = 0x00000000
+[  156.628980] dc_write: 0x0008a81c = 0x00000000
+[  156.628988] dc_read_immediate: 0x00018000 = 0x00000000
+[  156.628988] dc_write_immediate: 0x00018000 = 0x00000001
+[  156.628996] dc_read_immediate: 0x000ac000 = 0x00000000
+[  156.628996] dc_write_immediate: 0x000ac000 = 0x00000001
+[  156.629004] dc_read_immediate: 0x000b6a30 = 0x00000000
+[  156.629004] dc_write_immediate: 0x000b6a30 = 0x00000001
+[  156.629005] vs_dc_commit_non_shadow_reg_cache: committing display 2 non shadow reg cache
+[  156.629005] vs_dpu_reg_cache_commit: i = 0, 0x000b6b04 = 0x00000006
+[  156.629006] vs_dpu_reg_cache_commit: i = 1, 0x000b685c = 0x00000000
+[  156.629006] vs_dpu_reg_cache_commit: i = 2, 0x000b6870 = 0x00000001
+[  156.629007] vs_dpu_reg_cache_commit: i = 3, 0x000b6848 = 0x00000024
+[  156.629007] vs_dpu_reg_cache_commit: i = 4, 0x000b6b04 = 0x00000004
+[  156.629008] vs_dpu_reg_cache_commit: i = 5, 0x000c8000 = 0x00000002
+[  156.629008] dc_write_immediate: 0x000b6104 = 0x00000002
+[  156.629054] dc_read_immediate: 0x000c5014 = 0x00000000
+[  156.629060] dc_read_immediate: 0x000909bc = 0x00000000
+[  156.629060] display_id:2, output_id:2, dest:0, group mask:0x7 leader_id:2
+[  156.629061] dc_read: 0x000b68a8 = 0x00000000
+[  156.629066] dc_read_immediate: 0x00083a30 = 0x00000007
+[  156.629067] dc_write_immediate: 0x00083a30 = 0x00000000
+[  156.629074] dc_read_immediate: 0x00080004 = 0x00000000
+[  156.629075] dc_write_immediate: 0x00080004 = 0x00000000
+[  156.629141] dc_write_immediate: 0x000b6080 = 0x00000001
+[  156.629302] dc_read_immediate: 0x00000024 = 0x00000000
+[  156.629322] dc_read_immediate: 0x0000201c = 0x00000000
+[  156.629331] dc_read_immediate: 0x0000241c = 0x00000000
+[  156.629336] dc_read_immediate: 0x0000281c = 0x00000000
+[  156.629342] dc_read_immediate: 0x00002c1c = 0x00000000
+[  156.629348] dc_read_immediate: 0x0000301c = 0x00000000
+[  156.629353] dc_read_immediate: 0x0000341c = 0x00000000
+[  156.629359] dc_read_immediate: 0x00040024 = 0x00000000
+[  156.629366] dc_read_immediate: 0x0004201c = 0x00000000
+[  156.629372] dc_read_immediate: 0x0004241c = 0x00000000
+[  156.629377] dc_read_immediate: 0x0004281c = 0x00000000
+[  156.629383] dc_read_immediate: 0x00042c1c = 0x00000000
+[  156.629389] dc_read_immediate: 0x0004301c = 0x00000000
+[  156.629394] dc_read_immediate: 0x0004341c = 0x00000000
+[  156.629400] dc_read_immediate: 0x00083464 = 0x00000001
+[  156.629401] dc_write_immediate: 0x00083464 = 0x00000001
+[  156.629409] dc_read_immediate: 0x0008374c = 0x00000000
+[  156.629414] dc_read_immediate: 0x00083a34 = 0x00000000
+[  156.629420] dc_read_immediate: 0x00083d1c = 0x00000000
+[  156.629425] dc_read_immediate: 0x00082bbc = 0x00000000
+[  156.629431] dc_read_immediate: 0x00082e98 = 0x00000000
+[  156.629437] dc_read_immediate: 0x00083180 = 0x00000000
+[  156.629443] dc_read_immediate: 0x00080008 = 0x00000000
+[  156.629448] dc_read_immediate: 0x00080008 = 0x00000000
+[  156.629449] dc_isr: frm_start=0x1 frm_done=0x0 wb_frm_done=0x0
+[  190.527175] dc_read_immediate: 0x00000024 = 0x00000000
+[  190.527200] dc_read_immediate: 0x0000201c = 0x00000000
+[  190.527211] dc_read_immediate: 0x0000241c = 0x00000000
+[  190.527220] dc_read_immediate: 0x0000281c = 0x00000000
+[  190.527228] dc_read_immediate: 0x00002c1c = 0x00000000
+[  190.527237] dc_read_immediate: 0x0000301c = 0x00000000
+[  190.527245] dc_read_immediate: 0x0000341c = 0x00000000
+[  190.527253] dc_read_immediate: 0x00040024 = 0x00000000
+[  190.527262] dc_read_immediate: 0x0004201c = 0x00000000
+[  190.527271] dc_read_immediate: 0x0004241c = 0x00000000
+[  190.527279] dc_read_immediate: 0x0004281c = 0x00000000
+[  190.527287] dc_read_immediate: 0x00042c1c = 0x00000000
+[  190.527295] dc_read_immediate: 0x0004301c = 0x00000000
+[  190.527303] dc_read_immediate: 0x0004341c = 0x00000000
+[  190.527312] dc_read_immediate: 0x00083464 = 0x00000000
+[  190.527320] dc_read_immediate: 0x0008374c = 0x00000000
+[  190.527328] dc_read_immediate: 0x00083a34 = 0x00000000
+[  190.527336] dc_read_immediate: 0x00083d1c = 0x00000000
+[  190.527344] dc_read_immediate: 0x00082bbc = 0x00000000
+[  190.527352] dc_read_immediate: 0x00082e98 = 0x00000001
+[  190.527356] dc_write_immediate: 0x00082e98 = 0x00000001
+[  190.527366] dc_read_immediate: 0x00083180 = 0x00000000
+[  190.527375] dc_read_immediate: 0x00080008 = 0x00000000
+[  190.527383] dc_read_immediate: 0x00080008 = 0x00000000
+[  190.527386] dc_isr: frm_start=0x0 frm_done=0x0 wb_frm_done=0x1
+[  190.527393] vs_writeback_handle_vblank: connector_id=0 armed=1
+[  190.527432] dc_read_immediate: 0x000b5080 = 0x00000000
+[  190.527436] dc_write_immediate: 0x000b5080 = 0x00000000
+[  190.527440] wb_set_fb_v2: set post wb 0 fb
+[  190.527448] dc_read_immediate: 0x00082e94 = 0x00000003
+[  190.527451] dc_write_immediate: 0x00082e94 = 0x00000000
+[  190.527455] dc_write: 0x000b5084 = 0x00000000
+[  190.527471] dc_read_immediate: 0x000b5080 = 0x00000000
+[  190.527474] dc_write_immediate: 0x000b5080 = 0x00000001
+[  190.527478] dc_write_immediate: 0x000b6650 = 0x00000001
+[  190.530900] dc_read_immediate: 0x00000024 = 0x00000000
+[  190.530923] dc_read_immediate: 0x0000201c = 0x00000000
+[  190.530935] dc_read_immediate: 0x0000241c = 0x00000000
+[  190.530944] dc_read_immediate: 0x0000281c = 0x00000000
+[  190.530952] dc_read_immediate: 0x00002c1c = 0x00000000
+[  190.530960] dc_read_immediate: 0x0000301c = 0x00000000
+[  190.530968] dc_read_immediate: 0x0000341c = 0x00000000
+[  190.530977] dc_read_immediate: 0x00040024 = 0x00000000
+[  190.530985] dc_read_immediate: 0x0004201c = 0x00000000
+[  190.530994] dc_read_immediate: 0x0004241c = 0x00000000
+[  190.531002] dc_read_immediate: 0x0004281c = 0x00000000
+[  190.531010] dc_read_immediate: 0x00042c1c = 0x00000000
+[  190.531018] dc_read_immediate: 0x0004301c = 0x00000000
+[  190.531026] dc_read_immediate: 0x0004341c = 0x00000000
+[  190.531035] dc_read_immediate: 0x00083464 = 0x00000000
+[  190.531043] dc_read_immediate: 0x0008374c = 0x00000000
+[  190.531051] dc_read_immediate: 0x00083a34 = 0x00000000
+[  190.531059] dc_read_immediate: 0x00083d1c = 0x00000000
+[  190.531067] dc_read_immediate: 0x00082bbc = 0x00000000
+[  190.531075] dc_read_immediate: 0x00083180 = 0x00000001
+[  190.531079] dc_write_immediate: 0x00083180 = 0x00000001
+[  190.531090] dc_read_immediate: 0x00080008 = 0x00000000
+[  190.531098] dc_read_immediate: 0x00080008 = 0x00000000
+[  190.531101] dc_isr: frm_start=0x0 frm_done=0x0 wb_frm_done=0x2
+[  190.531108] vs_writeback_handle_vblank: connector_id=1 armed=1
+[  190.531142] dc_read_immediate: 0x000b5840 = 0x00000000
+[  190.531146] dc_write_immediate: 0x000b5840 = 0x00000000
+[  190.531150] wb_set_fb_v2: set post wb 1 fb
+[  190.531158] dc_read_immediate: 0x0008317c = 0x00000003
+[  190.531161] dc_write_immediate: 0x0008317c = 0x00000000
+[  190.531165] dc_write: 0x000b5844 = 0x00000000
+[  190.531182] dc_read_immediate: 0x000b5840 = 0x00000000
+[  190.531185] dc_write_immediate: 0x000b5840 = 0x00000001
+[  190.531188] dc_write_immediate: 0x000b6650 = 0x00000001
+[  190.550868] dc_read_immediate: 0x00000024 = 0x00000000
+[  190.550893] dc_read_immediate: 0x0000201c = 0x00000000
+[  190.550904] dc_read_immediate: 0x0000241c = 0x00000000
+[  190.550913] dc_read_immediate: 0x0000281c = 0x00000000
+[  190.550921] dc_read_immediate: 0x00002c1c = 0x00000000
+[  190.550929] dc_read_immediate: 0x0000301c = 0x00000000
+[  190.550937] dc_read_immediate: 0x0000341c = 0x00000000
+[  190.550945] dc_read_immediate: 0x00040024 = 0x00000000
+[  190.550954] dc_read_immediate: 0x0004201c = 0x00000000
+[  190.550963] dc_read_immediate: 0x0004241c = 0x00000000
+[  190.550971] dc_read_immediate: 0x0004281c = 0x00000000
+[  190.550979] dc_read_immediate: 0x00042c1c = 0x00000000
+[  190.550987] dc_read_immediate: 0x0004301c = 0x00000000
+[  190.550995] dc_read_immediate: 0x0004341c = 0x00000000
+[  190.551003] dc_read_immediate: 0x00083464 = 0x00000002
+[  190.551006] dc_write_immediate: 0x00083464 = 0x00000002
+[  190.551017] dc_read_immediate: 0x0008374c = 0x00000000
+[  190.551025] dc_read_immediate: 0x00083a34 = 0x00000000
+[  190.551034] dc_read_immediate: 0x00083d1c = 0x00000000
+[  190.551042] dc_read_immediate: 0x00082bbc = 0x00000000
+[  190.551050] dc_read_immediate: 0x00080008 = 0x00000000
+[  190.551058] dc_read_immediate: 0x00080008 = 0x00000000
+[  190.551061] dc_isr: frm_start=0x0 frm_done=0x1 wb_frm_done=0x0
+[  190.597910] dc_read_immediate: 0x00000024 = 0x00000000
+[  190.597935] dc_read_immediate: 0x0000201c = 0x00000000
+[  190.597945] dc_read_immediate: 0x0000241c = 0x00000000
+[  190.597955] dc_read_immediate: 0x0000281c = 0x00000000
+[  190.597963] dc_read_immediate: 0x00002c1c = 0x00000000
+[  190.597971] dc_read_immediate: 0x0000301c = 0x00000000
+[  190.597979] dc_read_immediate: 0x0000341c = 0x00000000
+[  190.597988] dc_read_immediate: 0x00040024 = 0x00000000
+[  190.597997] dc_read_immediate: 0x0004201c = 0x00000000
+[  190.598005] dc_read_immediate: 0x0004241c = 0x00000000
+[  190.598014] dc_read_immediate: 0x0004281c = 0x00000000
+[  190.598022] dc_read_immediate: 0x00042c1c = 0x00000000
+[  190.598030] dc_read_immediate: 0x0004301c = 0x00000000
+[  190.598038] dc_read_immediate: 0x0004341c = 0x00000000
+[  190.598046] dc_read_immediate: 0x00083464 = 0x00000001
+[  190.598049] dc_write_immediate: 0x00083464 = 0x00000001
+[  190.598060] dc_read_immediate: 0x0008374c = 0x00000000
+[  190.598068] dc_read_immediate: 0x00083a34 = 0x00000000
+[  190.598076] dc_read_immediate: 0x00083d1c = 0x00000000
+[  190.598084] dc_read_immediate: 0x00082bbc = 0x00000000
+[  190.598093] dc_read_immediate: 0x00080008 = 0x00000000
+[  190.598101] dc_read_immediate: 0x00080008 = 0x00000000
+[  190.598104] dc_isr: frm_start=0x1 frm_done=0x0 wb_frm_done=0x0
+[  197.608203] vs_dc_splice_compute_config, vs_crtc_state->splice_crtc_mask: 0x0, dc_info->splice_version: 0
+[  197.608207] vs_dc_splice_compute_config, vs_crtc_state->splice_crtc_mask: 0x0, dc_info->splice_version: 0
+[  197.608207] vs_dc_vrr_compute_config: vs_crtc_state->vrr vmin: 2237, vmax: 2796, enable: 0
+[  197.608208] vs_dc_splice_compute_config, vs_crtc_state->splice_crtc_mask: 0x0, dc_info->splice_version: 0
+[  197.608209] vs_dc_vrr_compute_config: vs_crtc_state->vrr vmin: 2237, vmax: 2796, enable: 0
+[  197.608212] vs_atomic_helper_check_plane_state, [PLANE:198:Layer3] plane_state->visible: 1
+[  197.608213] vs_atomic_helper_check_plane_state, [PLANE:218:Layer4] plane_state->visible: 1
+[  197.608214] vs_dc_check_display: panel scale enable: 0
+[  197.608215] vs_dc_check_display: panel scale enable: 0
+[  197.608215] vs_dc_check_display: panel scale enable: 0
+[  197.608221] dc_read: 0x000b60e8 = 0x00000000
+[  197.608222] ------------[ cut here ]------------
+[  197.608222] vs-drm 0000:01:00.0: [drm] drm_WARN_ON_ONCE(drm_drv_uses_atomic_modeset(dev))
+[  197.608256] WARNING: CPU: 6 PID: 3001 at drivers/gpu/drm/drm_vblank.c:730 drm_crtc_vblank_helper_get_vblank_timestamp_internal+0x32c/0x3e0 [drm]
+[  197.608280] Modules linked in: vs_drm(OE) nfsv3 nfs_acl rpcsec_gss_krb5 auth_rpcgss nfsv4 nfs lockd grace netfs tailm_drv2(OE) tailm_drv(OE) rfcomm snd_seq_dummy snd_hrtimer cmac algif_hash algif_skcipher af_alg qrtr bnep sunrpc binfmt_misc nls_iso8859_1 intel_uncore_frequency intel_uncore_frequency_common x86_pkg_temp_thermal snd_ctl_led snd_hda_codec_realtek snd_hda_codec_generic snd_hda_scodec_component snd_sof_pci_intel_tgl snd_sof_pci_intel_cnl snd_sof_intel_hda_generic soundwire_intel soundwire_generic_allocation soundwire_cadence snd_sof_intel_hda_common snd_soc_hdac_hda snd_sof_intel_hda_mlink snd_sof_intel_hda snd_hda_codec_hdmi snd_hda_ext_core snd_sof_pci snd_sof_xtensa_dsp snd_sof snd_sof_utils snd_soc_acpi_intel_match snd_soc_acpi soundwire_bus snd_soc_core snd_compress ac97_bus snd_pcm_dmaengine snd_hda_intel intel_powerclamp snd_intel_dspcfg coretemp snd_intel_sdw_acpi snd_hda_codec snd_hda_core kvm_intel iwlmvm snd_hwdep i915 kvm snd_pcm mac80211 snd_seq_midi snd_seq_midi_event crct10dif_pclmul
+[  197.608303]  ghash_clmulni_intel snd_rawmidi sha512_ssse3 drm_buddy sha256_ssse3 ttm btusb sha1_ssse3 mei_hdcp aesni_intel libarc4 btrtl snd_seq drm_display_helper processor_thermal_device_pci crypto_simd btintel cryptd processor_thermal_device dell_wmi snd_seq_device processor_thermal_wt_hint dell_pc iwlwifi cec snd_timer btbcm processor_thermal_rfim rc_core dell_smbios dell_wmi_sysman mei_me btmtk rapl platform_profile processor_thermal_rapl intel_rapl_msr dcdbas bluetooth intel_cstate dell_wmi_ddv dell_smm_hwmon snd dell_wmi_descriptor cfg80211 intel_rapl_common drm_kms_helper firmware_attributes_class i2c_i801 i2c_mux processor_thermal_wt_req mei i2c_algo_bit wmi_bmof i2c_smbus processor_thermal_power_floor processor_thermal_mbox soundcore int340x_thermal_zone intel_hid int3400_thermal acpi_thermal_rel acpi_pad acpi_tad sparse_keymap mac_hid sch_fq_codel msr parport_pc ppdev lp parport drm efi_pstore nfnetlink dmi_sysfs ip_tables x_tables autofs4 nvme nvme_core ahci libahci video e1000e crc32_pclmul vmd wmi
+[  197.608330]  pinctrl_alderlake
+[  197.608331] CPU: 6 UID: 0 PID: 3001 Comm: drmtest Tainted: G           OE      6.12.42 #1
+[  197.608333] Tainted: [O]=OOT_MODULE, [E]=UNSIGNED_MODULE
+[  197.608334] Hardware name: Dell Inc. Dell Pro Slim QCS1250/0172D1, BIOS 1.13.2 03/04/2026
+[  197.608334] RIP: 0010:drm_crtc_vblank_helper_get_vblank_timestamp_internal+0x32c/0x3e0 [drm]
+[  197.608347] Code: 4c 8b 67 50 4d 85 e4 75 03 4c 8b 27 e8 fd 71 1a d9 48 c7 c1 80 9d 5b c0 4c 89 e2 48 c7 c7 f4 ce 5b c0 48 89 c6 e8 44 cc 79 d8 <0f> 0b eb 1f 4d 85 e4 74 05 4d 8b 64 24 08 44 89 f2 48 c7 c6 f0 9c
+[  197.608348] RSP: 0018:ffffc13f44f67980 EFLAGS: 00010286
+[  197.608349] RAX: 0000000000000000 RBX: ffffffffc1c69510 RCX: 0000000000000027
+[  197.608350] RDX: 0000000000000027 RSI: 0000000000000003 RDI: ffff9ca43fd218c8
+[  197.608351] RBP: ffffc13f44f679f0 R08: 0000000000000003 R09: 0000000000000001
+[  197.608351] R10: ffffffff9b1db9f6 R11: 000000009b1db9c2 R12: ffff9ca141468a30
+[  197.608352] R13: 0000000000000000 R14: 0000000000000001 R15: ffff9ca18eb5b000
+[  197.608352] FS:  00007fa7ad5f5740(0000) GS:ffff9ca43fd00000(0000) knlGS:0000000000000000
+[  197.608353] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  197.608353] CR2: 0000000019d4b5d8 CR3: 000000018bcde005 CR4: 0000000000f72ef0
+[  197.608354] PKRU: 55555554
+[  197.608355] Call Trace:
+[  197.608356]  <TASK>
+[  197.608357]  drm_crtc_vblank_helper_get_vblank_timestamp+0x20/0x30 [drm]
+[  197.608370]  drm_crtc_get_last_vbltimestamp+0x56/0x90 [drm]
+[  197.608382]  drm_crtc_next_vblank_start+0x49/0x90 [drm]
+[  197.608394]  drm_atomic_helper_wait_for_fences+0x8b/0x1f0 [drm_kms_helper]
+[  197.608402]  drm_atomic_helper_commit+0xa1/0x160 [drm_kms_helper]
+[  197.608407]  drm_atomic_commit+0xa9/0xe0 [drm]
+[  197.608418]  ? __pfx___drm_printfn_info+0x10/0x10 [drm]
+[  197.608433]  drm_mode_atomic_ioctl+0xa9d/0xc90 [drm]
+[  197.608444]  ? __pfx_drm_mode_atomic_ioctl+0x10/0x10 [drm]
+[  197.608454]  drm_ioctl_kernel+0xab/0x110 [drm]
+[  197.608472]  drm_ioctl+0x2ca/0x580 [drm]
+[  197.608487]  ? __pfx_drm_mode_atomic_ioctl+0x10/0x10 [drm]
+[  197.608499]  ? do_pte_missing+0x20f/0xe70
+[  197.608502]  __x64_sys_ioctl+0x96/0xd0
+[  197.608503]  x64_sys_call+0x1209/0x20d0
+[  197.608505]  do_syscall_64+0x6f/0x110
+[  197.608508]  ? __count_memcg_events+0x7b/0x140
+[  197.608509]  ? handle_mm_fault+0x1a0/0x280
+[  197.608511]  ? do_user_addr_fault+0x569/0x820
+[  197.608513]  ? irqentry_exit_to_user_mode+0x33/0x170
+[  197.608514]  ? irqentry_exit+0x3f/0x50
+[  197.608516]  ? exc_page_fault+0x8d/0x180
+[  197.608517]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[  197.608519] RIP: 0033:0x7fa7acf250bd
+[  197.608520] Code: 04 25 28 00 00 00 48 89 45 c8 31 c0 48 8d 45 10 c7 45 b0 10 00 00 00 48 89 45 b8 48 8d 45 d0 48 89 45 c0 b8 10 00 00 00 0f 05 <89> c2 3d 00 f0 ff ff 77 1a 48 8b 45 c8 64 48 2b 04 25 28 00 00 00
+[  197.608521] RSP: 002b:00007ffd48828110 EFLAGS: 00000246 ORIG_RAX: 0000000000000010
+[  197.608522] RAX: ffffffffffffffda RBX: 00007ffd488281b0 RCX: 00007fa7acf250bd
+[  197.608523] RDX: 00007ffd488281b0 RSI: 00000000c03864bc RDI: 0000000000000003
+[  197.608523] RBP: 00007ffd48828160 R08: 0000000000000007 R09: 0000000000000007
+[  197.608524] R10: 0000000019d47f70 R11: 0000000000000246 R12: 0000000019d46fc0
+[  197.608524] R13: 0000000000000003 R14: 0000000019d4a0f0 R15: 0000000019d46f90
+[  197.608525]  </TASK>
+[  197.608526] ---[ end trace 0000000000000000 ]---
+[  197.608528] dc_read: 0x000b60e8 = 0x00000000
+[  197.608537] dc_read_immediate: 0x000b5080 = 0x00000000
+[  197.608537] dc_write_immediate: 0x000b5080 = 0x00000000
+[  197.608538] wb_set_fb_v2: set post wb 0 fb
+[  197.608545] dc_read_immediate: 0x00082e94 = 0x00000000
+[  197.608545] dc_write_immediate: 0x00082e94 = 0x00000003
+[  197.608546] dc_read: 0x000b50a4 = 0x00000000
+[  197.608546] dc_write: 0x000b50a4 = 0x00000000
+[  197.608548] dc_write: 0x000b50ac = 0x00000000
+[  197.608548] dc_write: 0x000b5088 = 0x00003c00
+[  197.608549] dc_write: 0x000b5120 = 0x00000000
+[  197.608549] dc_write: 0x000b5124 = 0x00000000
+[  197.608550] dc_write: 0x000b508c = 0x04800000
+[  197.608551] dc_write: 0x000b5090 = 0x00000001
+[  197.608551] dc_write: 0x000b5110 = 0x00000000
+[  197.608552] dc_write: 0x000b5114 = 0x00000000
+[  197.608552] dc_write: 0x000b5118 = 0x00000000
+[  197.608553] dc_write: 0x000b511c = 0x00000000
+[  197.608553] dc_write: 0x000b5084 = 0x00000001
+[  197.608554] dc_write_immediate: 0x000c5dc0 = 0x00000002
+[  197.608578] dc_read_immediate: 0x000b5840 = 0x00000000
+[  197.608578] dc_write_immediate: 0x000b5840 = 0x00000000
+[  197.608579] wb_set_fb_v2: set post wb 1 fb
+[  197.608586] dc_read_immediate: 0x0008317c = 0x00000000
+[  197.608586] dc_write_immediate: 0x0008317c = 0x00000003
+[  197.608587] dc_write_immediate: 0x000b5000 = 0x00000001
+[  197.608587] dc_read: 0x000b5864 = 0x00000000
+[  197.608588] dc_write: 0x000b5864 = 0x00000000
+[  197.608588] dc_write: 0x000b586c = 0x00000000
+[  197.608589] dc_write: 0x000b5848 = 0x00003c00
+[  197.608589] dc_write: 0x000b58e0 = 0x00000000
+[  197.608590] dc_write: 0x000b58e4 = 0x00000000
+[  197.608590] dc_write: 0x000b584c = 0x06800000
+[  197.608591] dc_write: 0x000b5850 = 0x00000001
+[  197.608591] dc_write: 0x000b58d0 = 0x00000000
+[  197.608592] dc_write: 0x000b58d4 = 0x00000000
+[  197.608592] dc_write: 0x000b58d8 = 0x00000000
+[  197.608593] dc_write: 0x000b58dc = 0x00000000
+[  197.608593] dc_write: 0x000b5844 = 0x00000001
+[  197.608594] dc_write_immediate: 0x000c5ee0 = 0x00000007
+[  197.608595] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  197.608595] update_display_std_splice: display0 splice: 0, enable: 0
+[  197.608596] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  197.608597] update_display_std_splice: display1 splice: 0, enable: 0
+[  197.608597] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  197.608598] update_display_std_splice: display2 splice: 0, enable: 0
+[  197.608600] get_roi_image_width : width: 1280, height: 720.
+[  197.608601] get_roi_image_width : width: 1280, height: 720.
+[  197.608621] dc_read_immediate: 0x00010000 = 0x00000000
+[  197.608621] dc_write_immediate: 0x00010000 = 0x00000000
+[  197.608629] dc_read_immediate: 0x0001c000 = 0x00000000
+[  197.608629] dc_write_immediate: 0x0001c000 = 0x00000000
+[  197.608637] dc_read_immediate: 0x000b5080 = 0x00000000
+[  197.608637] dc_write_immediate: 0x000b5080 = 0x00000000
+[  197.608645] dc_read_immediate: 0x0008c000 = 0x00000000
+[  197.608646] dc_write_immediate: 0x0008c000 = 0x00000000
+[  197.608653] dc_read_immediate: 0x000b6270 = 0x00000000
+[  197.608654] dc_write_immediate: 0x000b6270 = 0x00000000
+[  197.608655] vs_dpu_reg_cache_update, entry_count: 0, [0x000c9000, 0x00000000].
+[  197.608655] dc_write: 0x0001c02c = 0x0e800000
+[  197.608656] dc_write: 0x0001c030 = 0x00000001
+[  197.608657] dc_write: 0x0001c034 = 0x00000000
+[  197.608657] dc_write: 0x0001c038 = 0x00000000
+[  197.608658] dc_write: 0x0001c03c = 0x00000000
+[  197.608658] dc_write: 0x0001c040 = 0x00000000
+[  197.608659] dc_write: 0x0001c044 = 0x00001400
+[  197.608659] dc_write: 0x0001c048 = 0x00000000
+[  197.608660] dc_write: 0x0001c04c = 0x00000000
+[  197.608660] dc_write: 0x0001c05c = 0x02d00500
+[  197.608661] dc_read: 0x0001c088 = 0x00000001
+[  197.608661] dc_write: 0x0001ce08 = 0x00000000
+[  197.608662] dc_write: 0x0001c088 = 0x00000001
+[  197.608662] dc_write: 0x000d9000 = 0x00000003
+[  197.608663] dc_read: 0x0001c28c = 0x00000011
+[  197.608664] dc_write: 0x0001c28c = 0x00000010
+[  197.608664] dc_write: 0x0001c29c = 0x00000c80
+[  197.608665] dc_write: 0x0001c2a0 = 0x02d00500
+[  197.608665] dc_read: 0x000d9004 = 0x00000000
+[  197.608666] dc_write: 0x000d9004 = 0x00000000
+[  197.608667] dc_write: 0x0001c28c = 0x00000010
+[  197.608668] dc_write_immediate: 0x000b60f4 = 0x00000000
+[  197.608669] vs_dpu_reg_cache_update, entry_count: 1, [0x000b6344, 0x00000004].
+[  197.608669] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6724, 0x00000005].
+[  197.608670] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6b04, 0x00000006].
+[  197.608670] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6ee4, 0x00000004].
+[  197.608671] vs_dpu_reg_cache_update, entry_count: 0, [0x00000000, 0x00000000].
+[  197.608671] vs_dpu_reg_cache_update, entry_count: 2, [0x000c5010, 0x00000000].
+[  197.608698] dc_read_immediate: 0x00010000 = 0x00000000
+[  197.608698] dc_write_immediate: 0x00010000 = 0x00000001
+[  197.608706] dc_read_immediate: 0x0001c000 = 0x00000000
+[  197.608706] dc_write_immediate: 0x0001c000 = 0x00000001
+[  197.608714] dc_read_immediate: 0x000b5080 = 0x00000000
+[  197.608715] dc_write_immediate: 0x000b5080 = 0x00000001
+[  197.608715] dc_write_immediate: 0x000b6650 = 0x00000001
+[  197.608724] dc_read_immediate: 0x0008c000 = 0x00000000
+[  197.608725] dc_write_immediate: 0x0008c000 = 0x00000001
+[  197.608732] dc_read_immediate: 0x000b6270 = 0x00000000
+[  197.608733] dc_write_immediate: 0x000b6270 = 0x00000001
+[  197.608733] vs_dc_commit_non_shadow_reg_cache: waitting display 0 frm done
+[  224.519083] dc_read_immediate: 0x00000024 = 0x00000000
+[  224.519107] dc_read_immediate: 0x0000201c = 0x00000000
+[  224.519118] dc_read_immediate: 0x0000241c = 0x00000000
+[  224.519127] dc_read_immediate: 0x0000281c = 0x00000000
+[  224.519135] dc_read_immediate: 0x00002c1c = 0x00000000
+[  224.519143] dc_read_immediate: 0x0000301c = 0x00000000
+[  224.519152] dc_read_immediate: 0x0000341c = 0x00000000
+[  224.519160] dc_read_immediate: 0x00040024 = 0x00000000
+[  224.519169] dc_read_immediate: 0x0004201c = 0x00000000
+[  224.519177] dc_read_immediate: 0x0004241c = 0x00000000
+[  224.519186] dc_read_immediate: 0x0004281c = 0x00000000
+[  224.519194] dc_read_immediate: 0x00042c1c = 0x00000000
+[  224.519202] dc_read_immediate: 0x0004301c = 0x00000000
+[  224.519210] dc_read_immediate: 0x0004341c = 0x00000000
+[  224.519218] dc_read_immediate: 0x00083464 = 0x00000002
+[  224.519221] dc_write_immediate: 0x00083464 = 0x00000002
+[  224.519232] dc_read_immediate: 0x0008374c = 0x00000000
+[  224.519240] dc_read_immediate: 0x00083a34 = 0x00000000
+[  224.519248] dc_read_immediate: 0x00083d1c = 0x00000000
+[  224.519257] dc_read_immediate: 0x00082bbc = 0x00000000
+[  224.519265] dc_read_immediate: 0x00082e98 = 0x00000000
+[  224.519273] dc_read_immediate: 0x00083180 = 0x00000000
+[  224.519281] dc_read_immediate: 0x00080008 = 0x00000000
+[  224.519290] dc_read_immediate: 0x00080008 = 0x00000000
+[  224.519293] dc_isr: frm_start=0x0 frm_done=0x1 wb_frm_done=0x0
+[  224.519395] vs_dc_commit_non_shadow_reg_cache: committing display 0 non shadow reg cache
+[  224.519413] vs_dpu_reg_cache_commit: i = 0, 0x000c9000 = 0x00000000
+[  224.519421] vs_dpu_reg_cache_commit: i = 1, 0x000b6344 = 0x00000004
+[  224.519425] vs_dpu_reg_cache_commit: i = 2, 0x000c5010 = 0x00000000
+[  224.519430] dc_write_immediate: 0x000b6104 = 0x00000002
+[  224.519442] dc_read_immediate: 0x000c5014 = 0x00000000
+[  224.519450] dc_read_immediate: 0x000909bc = 0x00000000
+[  224.519460] dc_read_immediate: 0x00083464 = 0x00000000
+[  224.519462] dc_write_immediate: 0x00083464 = 0x00000001
+[  224.519466] dc_write_immediate: 0x000c5004 = 0x00004320
+[  224.519469] dc_write_immediate: 0x000b6080 = 0x00000001
+[  224.519484] dc_read_immediate: 0x00014000 = 0x00000000
+[  224.519487] dc_write_immediate: 0x00014000 = 0x00000000
+[  224.519498] dc_read_immediate: 0x00020000 = 0x00000000
+[  224.519500] dc_write_immediate: 0x00020000 = 0x00000000
+[  224.519511] dc_read_immediate: 0x000b5840 = 0x00000000
+[  224.519513] dc_write_immediate: 0x000b5840 = 0x00000000
+[  224.519523] dc_read_immediate: 0x0009c000 = 0x00000000
+[  224.519526] dc_write_immediate: 0x0009c000 = 0x00000000
+[  224.519536] dc_read_immediate: 0x000b6650 = 0x00000001
+[  224.519539] dc_write_immediate: 0x000b6650 = 0x00000000
+[  224.519544] vs_dpu_reg_cache_update, entry_count: 1, [0x000ca000, 0x00000001].
+[  224.519549] dc_write: 0x0002002c = 0x0ec00000
+[  224.519558] dc_write: 0x00020030 = 0x00000001
+[  224.519562] dc_write: 0x00020034 = 0x00000000
+[  224.519565] dc_write: 0x00020038 = 0x00000000
+[  224.519568] dc_write: 0x0002003c = 0x00000000
+[  224.519571] dc_write: 0x00020040 = 0x00000000
+[  224.519574] dc_write: 0x00020044 = 0x00001400
+[  224.519577] dc_write: 0x00020048 = 0x00000000
+[  224.519580] dc_write: 0x0002004c = 0x00000000
+[  224.519583] dc_write: 0x0002005c = 0x02d00500
+[  224.519587] dc_read: 0x00020088 = 0x00000001
+[  224.519590] dc_write: 0x00020e08 = 0x00000000
+[  224.519593] dc_write: 0x00020088 = 0x00000001
+[  224.519596] dc_write: 0x000da000 = 0x00000004
+[  224.519601] dc_read: 0x0002028c = 0x00000011
+[  224.519604] dc_write: 0x0002028c = 0x00000010
+[  224.519608] dc_write: 0x0002029c = 0x00000000
+[  224.519611] dc_write: 0x000202a0 = 0x02d00500
+[  224.519614] dc_read: 0x000da004 = 0x00000000
+[  224.519617] dc_write: 0x000da004 = 0x00000000
+[  224.519621] dc_write: 0x0002028c = 0x00000010
+[  224.519627] dc_write_immediate: 0x000b64d4 = 0x00000000
+[  224.519638] dc_read_immediate: 0x00014000 = 0x00000000
+[  224.519643] dc_write_immediate: 0x00014000 = 0x00000001
+[  224.519656] dc_read_immediate: 0x00020000 = 0x00000000
+[  224.519661] dc_write_immediate: 0x00020000 = 0x00000001
+[  224.519674] dc_read_immediate: 0x000b5840 = 0x00000000
+[  224.519679] dc_write_immediate: 0x000b5840 = 0x00000001
+[  224.519685] dc_write_immediate: 0x000b6650 = 0x00000001
+[  224.519698] dc_read_immediate: 0x0009c000 = 0x00000000
+[  224.519703] dc_write_immediate: 0x0009c000 = 0x00000001
+[  224.519716] dc_read_immediate: 0x000b6650 = 0x00000001
+[  224.519722] dc_write_immediate: 0x000b6650 = 0x00000001
+[  224.519728] vs_dc_commit_non_shadow_reg_cache: committing display 1 non shadow reg cache
+[  224.519735] vs_dpu_reg_cache_commit: i = 0, 0x000b6724 = 0x00000005
+[  224.519741] vs_dpu_reg_cache_commit: i = 1, 0x000ca000 = 0x00000001
+[  224.519748] dc_write_immediate: 0x000b6104 = 0x00000002
+[  224.519761] dc_read_immediate: 0x000c5014 = 0x00000000
+[  224.519770] dc_read_immediate: 0x000909bc = 0x00000000
+[  224.519780] dc_read: 0x000b64c8 = 0x00000000
+[  224.519794] dc_read_immediate: 0x00083748 = 0x00000000
+[  224.519800] dc_write_immediate: 0x00083748 = 0x00000007
+[  224.519813] dc_read_immediate: 0x00080004 = 0x00000000
+[  224.519819] dc_write_immediate: 0x00080004 = 0x00000020
+[  224.519826] dc_read: 0x000b64c8 = 0x00000000
+[  224.519837] dc_read_immediate: 0x0008374c = 0x00000000
+[  224.519842] dc_write_immediate: 0x0008374c = 0x00000001
+[  224.519848] dc_write_immediate: 0x000c5004 = 0x00004320
+[  224.519854] dc_write_immediate: 0x000b6460 = 0x00000001
+[  224.519867] dc_read_immediate: 0x00018000 = 0x00000000
+[  224.519872] dc_write_immediate: 0x00018000 = 0x00000000
+[  224.519886] dc_read_immediate: 0x000ac000 = 0x00000000
+[  224.519891] dc_write_immediate: 0x000ac000 = 0x00000000
+[  224.519904] dc_read_immediate: 0x000b6a30 = 0x00000001
+[  224.519909] dc_write_immediate: 0x000b6a30 = 0x00000000
+[  224.519916] dc_write_immediate: 0x000b68b4 = 0x00000000
+[  224.519926] dc_read_immediate: 0x00018000 = 0x00000000
+[  224.519929] dc_write_immediate: 0x00018000 = 0x00000001
+[  224.519940] dc_read_immediate: 0x000ac000 = 0x00000000
+[  224.519942] dc_write_immediate: 0x000ac000 = 0x00000001
+[  224.519952] dc_read_immediate: 0x000b6a30 = 0x00000000
+[  224.519955] dc_write_immediate: 0x000b6a30 = 0x00000001
+[  224.519958] vs_dc_commit_non_shadow_reg_cache: committing display 2 non shadow reg cache
+[  224.519963] vs_dpu_reg_cache_commit: i = 0, 0x000b6b04 = 0x00000006
+[  224.519969] dc_write_immediate: 0x000b6104 = 0x00000002
+[  224.519983] dc_read_immediate: 0x000c5014 = 0x00000000
+[  224.519994] dc_read_immediate: 0x000909bc = 0x00000000
+[  224.520001] dc_read: 0x000b68a8 = 0x00000000
+[  224.520012] dc_read_immediate: 0x00083a30 = 0x00000000
+[  224.520017] dc_write_immediate: 0x00083a30 = 0x00000007
+[  224.520029] dc_read_immediate: 0x00000024 = 0x00000000
+[  224.520033] dc_read_immediate: 0x00080004 = 0x00000020
+[  224.520043] dc_write_immediate: 0x00080004 = 0x00000020
+[  224.520050] dc_read_immediate: 0x0000201c = 0x00000000
+[  224.520051] dc_read: 0x000b68a8 = 0x00000000
+[  224.520065] dc_read_immediate: 0x00083a34 = 0x00000000
+[  224.520069] dc_read_immediate: 0x0000241c = 0x00000000
+[  224.520071] dc_write_immediate: 0x00083a34 = 0x00000001
+[  224.520077] dc_write_immediate: 0x000c5004 = 0x00004320
+[  224.520082] dc_write_immediate: 0x000b6840 = 0x00000001
+[  224.520085] dc_read_immediate: 0x0000281c = 0x00000000
+[  224.520094] dc_read_immediate: 0x00002c1c = 0x00000000
+[  224.520103] dc_read_immediate: 0x0000301c = 0x00000000
+[  224.520113] dc_read_immediate: 0x0000341c = 0x00000000
+[  224.520122] dc_read_immediate: 0x00040024 = 0x00000000
+[  224.520132] dc_read_immediate: 0x0004201c = 0x00000000
+[  224.520141] dc_read_immediate: 0x0004241c = 0x00000000
+[  224.520150] dc_read_immediate: 0x0004281c = 0x00000000
+[  224.520159] dc_read_immediate: 0x00042c1c = 0x00000000
+[  224.520168] dc_read_immediate: 0x0004301c = 0x00000000
+[  224.520177] dc_read_immediate: 0x0004341c = 0x00000000
+[  224.520187] dc_read_immediate: 0x00083464 = 0x00000000
+[  224.520196] dc_read_immediate: 0x0008374c = 0x00000001
+[  224.520200] dc_write_immediate: 0x0008374c = 0x00000001
+[  224.520212] dc_read_immediate: 0x00083a34 = 0x00000001
+[  224.520217] dc_write_immediate: 0x00083a34 = 0x00000001
+[  224.520228] dc_read_immediate: 0x00083d1c = 0x00000000
+[  224.520238] dc_read_immediate: 0x00082bbc = 0x00000000
+[  224.520248] dc_read_immediate: 0x00082e98 = 0x00000000
+[  224.520258] dc_read_immediate: 0x00083180 = 0x00000000
+[  224.520268] dc_read_immediate: 0x00080008 = 0x00000000
+[  224.520277] dc_read_immediate: 0x00080008 = 0x00000000
+[  224.520282] dc_isr: frm_start=0x6 frm_done=0x0 wb_frm_done=0x0
+[  224.566064] dc_read_immediate: 0x00000024 = 0x00000000
+[  224.566088] dc_read_immediate: 0x0000201c = 0x00000000
+[  224.566099] dc_read_immediate: 0x0000241c = 0x00000000
+[  224.566108] dc_read_immediate: 0x0000281c = 0x00000000
+[  224.566116] dc_read_immediate: 0x00002c1c = 0x00000000
+[  224.566124] dc_read_immediate: 0x0000301c = 0x00000000
+[  224.566132] dc_read_immediate: 0x0000341c = 0x00000000
+[  224.566141] dc_read_immediate: 0x00040024 = 0x00000000
+[  224.566149] dc_read_immediate: 0x0004201c = 0x00000000
+[  224.566158] dc_read_immediate: 0x0004241c = 0x00000000
+[  224.566166] dc_read_immediate: 0x0004281c = 0x00000000
+[  224.566174] dc_read_immediate: 0x00042c1c = 0x00000000
+[  224.566182] dc_read_immediate: 0x0004301c = 0x00000000
+[  224.566190] dc_read_immediate: 0x0004341c = 0x00000000
+[  224.566199] dc_read_immediate: 0x00083464 = 0x00000001
+[  224.566202] dc_write_immediate: 0x00083464 = 0x00000001
+[  224.566213] dc_read_immediate: 0x0008374c = 0x00000000
+[  224.566221] dc_read_immediate: 0x00083a34 = 0x00000000
+[  224.566229] dc_read_immediate: 0x00083d1c = 0x00000000
+[  224.566237] dc_read_immediate: 0x00082bbc = 0x00000000
+[  224.566245] dc_read_immediate: 0x00082e98 = 0x00000000
+[  224.566254] dc_read_immediate: 0x00083180 = 0x00000000
+[  224.566262] dc_read_immediate: 0x00080008 = 0x00000000
+[  224.566271] dc_read_immediate: 0x00080008 = 0x00000000
+[  224.566274] dc_isr: frm_start=0x1 frm_done=0x0 wb_frm_done=0x0
+[  236.381219] dc_read_immediate: 0x00000024 = 0x00000000
+[  236.381244] dc_read_immediate: 0x0000201c = 0x00000000
+[  236.381254] dc_read_immediate: 0x0000241c = 0x00000000
+[  236.381263] dc_read_immediate: 0x0000281c = 0x00000000
+[  236.381272] dc_read_immediate: 0x00002c1c = 0x00000000
+[  236.381280] dc_read_immediate: 0x0000301c = 0x00000000
+[  236.381288] dc_read_immediate: 0x0000341c = 0x00000000
+[  236.381297] dc_read_immediate: 0x00040024 = 0x00000000
+[  236.381305] dc_read_immediate: 0x0004201c = 0x00000000
+[  236.381313] dc_read_immediate: 0x0004241c = 0x00000000
+[  236.381322] dc_read_immediate: 0x0004281c = 0x00000000
+[  236.381330] dc_read_immediate: 0x00042c1c = 0x00000000
+[  236.381338] dc_read_immediate: 0x0004301c = 0x00000000
+[  236.381346] dc_read_immediate: 0x0004341c = 0x00000000
+[  236.381354] dc_read_immediate: 0x00083464 = 0x00000000
+[  236.381362] dc_read_immediate: 0x0008374c = 0x00000000
+[  236.381370] dc_read_immediate: 0x00083a34 = 0x00000000
+[  236.381379] dc_read_immediate: 0x00083d1c = 0x00000000
+[  236.381387] dc_read_immediate: 0x00082bbc = 0x00000000
+[  236.381395] dc_read_immediate: 0x00082e98 = 0x00000000
+[  236.381403] dc_read_immediate: 0x00083180 = 0x00000001
+[  236.381406] dc_write_immediate: 0x00083180 = 0x00000001
+[  236.381417] dc_read_immediate: 0x00080008 = 0x00000000
+[  236.381426] dc_read_immediate: 0x00080008 = 0x00000000
+[  236.381429] dc_isr: frm_start=0x0 frm_done=0x0 wb_frm_done=0x2
+[  236.381435] vs_writeback_handle_vblank: connector_id=1 armed=1
+[  236.381476] dc_read_immediate: 0x000b5840 = 0x00000000
+[  236.381480] dc_write_immediate: 0x000b5840 = 0x00000000
+[  236.381483] wb_set_fb_v2: set post wb 1 fb
+[  236.381492] dc_read_immediate: 0x0008317c = 0x00000003
+[  236.381495] dc_write_immediate: 0x0008317c = 0x00000000
+[  236.381498] dc_write: 0x000b5844 = 0x00000000
+[  236.381515] dc_read_immediate: 0x000b5840 = 0x00000000
+[  236.381518] dc_write_immediate: 0x000b5840 = 0x00000001
+[  236.381522] dc_write_immediate: 0x000b6650 = 0x00000001
+[  236.386876] dc_read_immediate: 0x00000024 = 0x00000000
+[  236.386900] dc_read_immediate: 0x0000201c = 0x00000000
+[  236.386910] dc_read_immediate: 0x0000241c = 0x00000000
+[  236.386920] dc_read_immediate: 0x0000281c = 0x00000000
+[  236.386928] dc_read_immediate: 0x00002c1c = 0x00000000
+[  236.386937] dc_read_immediate: 0x0000301c = 0x00000000
+[  236.386945] dc_read_immediate: 0x0000341c = 0x00000000
+[  236.386954] dc_read_immediate: 0x00040024 = 0x00000000
+[  236.386962] dc_read_immediate: 0x0004201c = 0x00000000
+[  236.386971] dc_read_immediate: 0x0004241c = 0x00000000
+[  236.386979] dc_read_immediate: 0x0004281c = 0x00000000
+[  236.386988] dc_read_immediate: 0x00042c1c = 0x00000000
+[  236.386996] dc_read_immediate: 0x0004301c = 0x00000000
+[  236.387004] dc_read_immediate: 0x0004341c = 0x00000000
+[  236.387012] dc_read_immediate: 0x00083464 = 0x00000000
+[  236.387020] dc_read_immediate: 0x0008374c = 0x00000002
+[  236.387024] dc_write_immediate: 0x0008374c = 0x00000002
+[  236.387035] dc_read_immediate: 0x00083a34 = 0x00000002
+[  236.387038] dc_write_immediate: 0x00083a34 = 0x00000002
+[  236.387048] dc_read_immediate: 0x00083d1c = 0x00000000
+[  236.387057] dc_read_immediate: 0x00082bbc = 0x00000000
+[  236.387065] dc_read_immediate: 0x00082e98 = 0x00000000
+[  236.387073] dc_read_immediate: 0x00080008 = 0x00000000
+[  236.387082] dc_read_immediate: 0x00080008 = 0x00000000
+[  236.387085] dc_isr: frm_start=0x0 frm_done=0x6 wb_frm_done=0x0
+[  236.403102] dc_read_immediate: 0x00000024 = 0x00000000
+[  236.403124] dc_read_immediate: 0x0000201c = 0x00000000
+[  236.403135] dc_read_immediate: 0x0000241c = 0x00000000
+[  236.403143] dc_read_immediate: 0x0000281c = 0x00000000
+[  236.403151] dc_read_immediate: 0x00002c1c = 0x00000000
+[  236.403159] dc_read_immediate: 0x0000301c = 0x00000000
+[  236.403168] dc_read_immediate: 0x0000341c = 0x00000000
+[  236.403176] dc_read_immediate: 0x00040024 = 0x00000000
+[  236.403184] dc_read_immediate: 0x0004201c = 0x00000000
+[  236.403192] dc_read_immediate: 0x0004241c = 0x00000000
+[  236.403200] dc_read_immediate: 0x0004281c = 0x00000000
+[  236.403208] dc_read_immediate: 0x00042c1c = 0x00000000
+[  236.403216] dc_read_immediate: 0x0004301c = 0x00000000
+[  236.403224] dc_read_immediate: 0x0004341c = 0x00000000
+[  236.403232] dc_read_immediate: 0x00083464 = 0x00000000
+[  236.403240] dc_read_immediate: 0x0008374c = 0x00000001
+[  236.403243] dc_write_immediate: 0x0008374c = 0x00000001
+[  236.403253] dc_read_immediate: 0x00083a34 = 0x00000001
+[  236.403256] dc_write_immediate: 0x00083a34 = 0x00000001
+[  236.403268] dc_read_immediate: 0x00083d1c = 0x00000000
+[  236.403276] dc_read_immediate: 0x00082bbc = 0x00000000
+[  236.403284] dc_read_immediate: 0x00082e98 = 0x00000000
+[  236.403291] dc_read_immediate: 0x00080008 = 0x00000000
+[  236.403300] dc_read_immediate: 0x00080008 = 0x00000000
+[  236.403302] dc_isr: frm_start=0x6 frm_done=0x0 wb_frm_done=0x0
+[  248.270136] dc_read_immediate: 0x00000024 = 0x00000000
+[  248.270161] dc_read_immediate: 0x0000201c = 0x00000000
+[  248.270172] dc_read_immediate: 0x0000241c = 0x00000000
+[  248.270182] dc_read_immediate: 0x0000281c = 0x00000000
+[  248.270190] dc_read_immediate: 0x00002c1c = 0x00000000
+[  248.270198] dc_read_immediate: 0x0000301c = 0x00000000
+[  248.270206] dc_read_immediate: 0x0000341c = 0x00000000
+[  248.270214] dc_read_immediate: 0x00040024 = 0x00000000
+[  248.270223] dc_read_immediate: 0x0004201c = 0x00000000
+[  248.270231] dc_read_immediate: 0x0004241c = 0x00000000
+[  248.270240] dc_read_immediate: 0x0004281c = 0x00000000
+[  248.270248] dc_read_immediate: 0x00042c1c = 0x00000000
+[  248.270256] dc_read_immediate: 0x0004301c = 0x00000000
+[  248.270264] dc_read_immediate: 0x0004341c = 0x00000000
+[  248.270272] dc_read_immediate: 0x00083464 = 0x00000000
+[  248.270281] dc_read_immediate: 0x0008374c = 0x00000002
+[  248.270284] dc_write_immediate: 0x0008374c = 0x00000002
+[  248.270295] dc_read_immediate: 0x00083a34 = 0x00000002
+[  248.270298] dc_write_immediate: 0x00083a34 = 0x00000002
+[  248.270308] dc_read_immediate: 0x00083d1c = 0x00000000
+[  248.270316] dc_read_immediate: 0x00082bbc = 0x00000000
+[  248.270325] dc_read_immediate: 0x00082e98 = 0x00000000
+[  248.270333] dc_read_immediate: 0x00080008 = 0x00000000
+[  248.270341] dc_read_immediate: 0x00080008 = 0x00000000
+[  248.270344] dc_isr: frm_start=0x0 frm_done=0x6 wb_frm_done=0x0
+[  248.286363] dc_read_immediate: 0x00000024 = 0x00000000
+[  248.286387] dc_read_immediate: 0x0000201c = 0x00000000
+[  248.286398] dc_read_immediate: 0x0000241c = 0x00000000
+[  248.286407] dc_read_immediate: 0x0000281c = 0x00000000
+[  248.286416] dc_read_immediate: 0x00002c1c = 0x00000000
+[  248.286424] dc_read_immediate: 0x0000301c = 0x00000000
+[  248.286432] dc_read_immediate: 0x0000341c = 0x00000000
+[  248.286441] dc_read_immediate: 0x00040024 = 0x00000000
+[  248.286449] dc_read_immediate: 0x0004201c = 0x00000000
+[  248.286458] dc_read_immediate: 0x0004241c = 0x00000000
+[  248.286466] dc_read_immediate: 0x0004281c = 0x00000000
+[  248.286474] dc_read_immediate: 0x00042c1c = 0x00000000
+[  248.286482] dc_read_immediate: 0x0004301c = 0x00000000
+[  248.286490] dc_read_immediate: 0x0004341c = 0x00000000
+[  248.286499] dc_read_immediate: 0x00083464 = 0x00000000
+[  248.286507] dc_read_immediate: 0x0008374c = 0x00000001
+[  248.286510] dc_write_immediate: 0x0008374c = 0x00000001
+[  248.286521] dc_read_immediate: 0x00083a34 = 0x00000001
+[  248.286524] dc_write_immediate: 0x00083a34 = 0x00000001
+[  248.286534] dc_read_immediate: 0x00083d1c = 0x00000000
+[  248.286543] dc_read_immediate: 0x00082bbc = 0x00000000
+[  248.286551] dc_read_immediate: 0x00082e98 = 0x00000000
+[  248.286559] dc_read_immediate: 0x00080008 = 0x00000000
+[  248.286568] dc_read_immediate: 0x00080008 = 0x00000000
+[  248.286571] dc_isr: frm_start=0x6 frm_done=0x0 wb_frm_done=0x0
+[  258.463945] dc_read_immediate: 0x00000024 = 0x00000000
+[  258.463970] dc_read_immediate: 0x0000201c = 0x00000000
+[  258.463980] dc_read_immediate: 0x0000241c = 0x00000000
+[  258.463989] dc_read_immediate: 0x0000281c = 0x00000000
+[  258.463998] dc_read_immediate: 0x00002c1c = 0x00000000
+[  258.464006] dc_read_immediate: 0x0000301c = 0x00000000
+[  258.464014] dc_read_immediate: 0x0000341c = 0x00000000
+[  258.464023] dc_read_immediate: 0x00040024 = 0x00000000
+[  258.464031] dc_read_immediate: 0x0004201c = 0x00000000
+[  258.464040] dc_read_immediate: 0x0004241c = 0x00000000
+[  258.464048] dc_read_immediate: 0x0004281c = 0x00000000
+[  258.464056] dc_read_immediate: 0x00042c1c = 0x00000000
+[  258.464065] dc_read_immediate: 0x0004301c = 0x00000000
+[  258.464073] dc_read_immediate: 0x0004341c = 0x00000000
+[  258.464081] dc_read_immediate: 0x00083464 = 0x00000000
+[  258.464089] dc_read_immediate: 0x0008374c = 0x00000000
+[  258.464097] dc_read_immediate: 0x00083a34 = 0x00000000
+[  258.464105] dc_read_immediate: 0x00083d1c = 0x00000000
+[  258.464113] dc_read_immediate: 0x00082bbc = 0x00000000
+[  258.464121] dc_read_immediate: 0x00082e98 = 0x00000001
+[  258.464125] dc_write_immediate: 0x00082e98 = 0x00000001
+[  258.464135] dc_read_immediate: 0x00080008 = 0x00000000
+[  258.464144] dc_read_immediate: 0x00080008 = 0x00000000
+[  258.464147] dc_isr: frm_start=0x0 frm_done=0x0 wb_frm_done=0x1
+[  258.464153] vs_writeback_handle_vblank: connector_id=0 armed=1
+[  258.464193] dc_read_immediate: 0x000b5080 = 0x00000000
+[  258.464197] dc_write_immediate: 0x000b5080 = 0x00000000
+[  258.464200] wb_set_fb_v2: set post wb 0 fb
+[  258.464209] dc_read_immediate: 0x00082e94 = 0x00000003
+[  258.464212] dc_write_immediate: 0x00082e94 = 0x00000000
+[  258.464215] dc_write: 0x000b5084 = 0x00000000
+[  258.464232] dc_read_immediate: 0x000b5080 = 0x00000000
+[  258.464235] dc_write_immediate: 0x000b5080 = 0x00000001
+[  258.464238] dc_write_immediate: 0x000b6650 = 0x00000001
+[  258.487609] dc_read_immediate: 0x00000024 = 0x00000000
+[  258.487633] dc_read_immediate: 0x0000201c = 0x00000000
+[  258.487644] dc_read_immediate: 0x0000241c = 0x00000000
+[  258.487653] dc_read_immediate: 0x0000281c = 0x00000000
+[  258.487662] dc_read_immediate: 0x00002c1c = 0x00000000
+[  258.487670] dc_read_immediate: 0x0000301c = 0x00000000
+[  258.487678] dc_read_immediate: 0x0000341c = 0x00000000
+[  258.487686] dc_read_immediate: 0x00040024 = 0x00000000
+[  258.487695] dc_read_immediate: 0x0004201c = 0x00000000
+[  258.487703] dc_read_immediate: 0x0004241c = 0x00000000
+[  258.487712] dc_read_immediate: 0x0004281c = 0x00000000
+[  258.487720] dc_read_immediate: 0x00042c1c = 0x00000000
+[  258.487728] dc_read_immediate: 0x0004301c = 0x00000000
+[  258.487736] dc_read_immediate: 0x0004341c = 0x00000000
+[  258.487744] dc_read_immediate: 0x00083464 = 0x00000002
+[  258.487747] dc_write_immediate: 0x00083464 = 0x00000002
+[  258.487758] dc_read_immediate: 0x0008374c = 0x00000000
+[  258.487766] dc_read_immediate: 0x00083a34 = 0x00000000
+[  258.487775] dc_read_immediate: 0x00083d1c = 0x00000000
+[  258.487783] dc_read_immediate: 0x00082bbc = 0x00000000
+[  258.487791] dc_read_immediate: 0x00080008 = 0x00000000
+[  258.487800] dc_read_immediate: 0x00080008 = 0x00000000
+[  258.487803] dc_isr: frm_start=0x0 frm_done=0x1 wb_frm_done=0x0
+[  258.534691] dc_read_immediate: 0x00000024 = 0x00000000
+[  258.534717] dc_read_immediate: 0x0000201c = 0x00000000
+[  258.534727] dc_read_immediate: 0x0000241c = 0x00000000
+[  258.534737] dc_read_immediate: 0x0000281c = 0x00000000
+[  258.534745] dc_read_immediate: 0x00002c1c = 0x00000000
+[  258.534753] dc_read_immediate: 0x0000301c = 0x00000000
+[  258.534761] dc_read_immediate: 0x0000341c = 0x00000000
+[  258.534770] dc_read_immediate: 0x00040024 = 0x00000000
+[  258.534779] dc_read_immediate: 0x0004201c = 0x00000000
+[  258.534787] dc_read_immediate: 0x0004241c = 0x00000000
+[  258.534795] dc_read_immediate: 0x0004281c = 0x00000000
+[  258.534804] dc_read_immediate: 0x00042c1c = 0x00000000
+[  258.534812] dc_read_immediate: 0x0004301c = 0x00000000
+[  258.534820] dc_read_immediate: 0x0004341c = 0x00000000
+[  258.534828] dc_read_immediate: 0x00083464 = 0x00000001
+[  258.534832] dc_write_immediate: 0x00083464 = 0x00000001
+[  258.534842] dc_read_immediate: 0x0008374c = 0x00000000
+[  258.534851] dc_read_immediate: 0x00083a34 = 0x00000000
+[  258.534859] dc_read_immediate: 0x00083d1c = 0x00000000
+[  258.534867] dc_read_immediate: 0x00082bbc = 0x00000000
+[  258.534875] dc_read_immediate: 0x00080008 = 0x00000000
+[  258.534884] dc_read_immediate: 0x00080008 = 0x00000000
+[  258.534887] dc_isr: frm_start=0x1 frm_done=0x0 wb_frm_done=0x0
+[  258.575998] display_set_mode: display 0 is setting panel mode
+[  258.576014] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6344, 0x00000000].
+[  258.576022] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  258.576025] update_display_std_splice: display0 splice: 0, enable: 0
+[  258.576046] dc_read_immediate: 0x00010000 = 0x00000000
+[  258.576050] dc_write_immediate: 0x00010000 = 0x00000000
+[  258.576061] dc_read_immediate: 0x0001c000 = 0x00000000
+[  258.576064] dc_write_immediate: 0x0001c000 = 0x00000000
+[  258.576074] dc_read_immediate: 0x0008c000 = 0x00000000
+[  258.576077] dc_write_immediate: 0x0008c000 = 0x00000000
+[  258.576087] dc_read_immediate: 0x000b6270 = 0x00000000
+[  258.576089] dc_write_immediate: 0x000b6270 = 0x00000000
+[  258.576094] vs_dpu_reg_cache_update, entry_count: 1, [0x000c6000, 0x00000000].
+[  258.576101] dc_read: 0x00010088 = 0x00000009
+[  258.576104] dc_write: 0x00010e08 = 0x00000000
+[  258.576109] dc_write: 0x00010088 = 0x00000008
+[  258.576112] dc_write: 0x000d6000 = 0x00000000
+[  258.576116] dc_write: 0x00010290 = 0x00000000
+[  258.576119] dc_write: 0x00010288 = 0x00000000
+[  258.576123] vs_dpu_reg_cache_update, entry_count: 2, [0x000c9000, 0x00000000].
+[  258.576127] dc_read: 0x0001c088 = 0x00000001
+[  258.576129] dc_write: 0x0001ce08 = 0x00000000
+[  258.576132] dc_write: 0x0001c088 = 0x00000000
+[  258.576136] dc_write: 0x000d9000 = 0x00000003
+[  258.576139] dc_write: 0x0001c290 = 0x00000000
+[  258.576142] dc_write: 0x0001c288 = 0x00000000
+[  258.576147] dc_write_immediate: 0x000b60f4 = 0x00000000
+[  258.576157] dc_read_immediate: 0x00010000 = 0x00000000
+[  258.576160] dc_write_immediate: 0x00010000 = 0x00000001
+[  258.576170] dc_read_immediate: 0x0001c000 = 0x00000000
+[  258.576173] dc_write_immediate: 0x0001c000 = 0x00000001
+[  258.576183] dc_read_immediate: 0x0008c000 = 0x00000000
+[  258.576186] dc_write_immediate: 0x0008c000 = 0x00000001
+[  258.576196] dc_read_immediate: 0x000b6270 = 0x00000000
+[  258.576198] dc_write_immediate: 0x000b6270 = 0x00000001
+[  258.576201] vs_dc_commit_non_shadow_reg_cache: waitting display 0 frm done
+[  260.153217] dc_read_immediate: 0x00000024 = 0x00000000
+[  260.153242] dc_read_immediate: 0x0000201c = 0x00000000
+[  260.153253] dc_read_immediate: 0x0000241c = 0x00000000
+[  260.153262] dc_read_immediate: 0x0000281c = 0x00000000
+[  260.153270] dc_read_immediate: 0x00002c1c = 0x00000000
+[  260.153279] dc_read_immediate: 0x0000301c = 0x00000000
+[  260.153287] dc_read_immediate: 0x0000341c = 0x00000000
+[  260.153295] dc_read_immediate: 0x00040024 = 0x00000000
+[  260.153304] dc_read_immediate: 0x0004201c = 0x00000000
+[  260.153312] dc_read_immediate: 0x0004241c = 0x00000000
+[  260.153320] dc_read_immediate: 0x0004281c = 0x00000000
+[  260.153329] dc_read_immediate: 0x00042c1c = 0x00000000
+[  260.153337] dc_read_immediate: 0x0004301c = 0x00000000
+[  260.153345] dc_read_immediate: 0x0004341c = 0x00000000
+[  260.153353] dc_read_immediate: 0x00083464 = 0x00000000
+[  260.153361] dc_read_immediate: 0x0008374c = 0x00000002
+[  260.153364] dc_write_immediate: 0x0008374c = 0x00000002
+[  260.153375] dc_read_immediate: 0x00083a34 = 0x00000002
+[  260.153378] dc_write_immediate: 0x00083a34 = 0x00000002
+[  260.153389] dc_read_immediate: 0x00083d1c = 0x00000000
+[  260.153397] dc_read_immediate: 0x00082bbc = 0x00000000
+[  260.153406] dc_read_immediate: 0x00080008 = 0x00000000
+[  260.153414] dc_read_immediate: 0x00080008 = 0x00000000
+[  260.153417] dc_isr: frm_start=0x0 frm_done=0x6 wb_frm_done=0x0
+[  260.169471] dc_read_immediate: 0x00000024 = 0x00000000
+[  260.169496] dc_read_immediate: 0x0000201c = 0x00000000
+[  260.169506] dc_read_immediate: 0x0000241c = 0x00000000
+[  260.169515] dc_read_immediate: 0x0000281c = 0x00000000
+[  260.169524] dc_read_immediate: 0x00002c1c = 0x00000000
+[  260.169532] dc_read_immediate: 0x0000301c = 0x00000000
+[  260.169540] dc_read_immediate: 0x0000341c = 0x00000000
+[  260.169549] dc_read_immediate: 0x00040024 = 0x00000000
+[  260.169558] dc_read_immediate: 0x0004201c = 0x00000000
+[  260.169566] dc_read_immediate: 0x0004241c = 0x00000000
+[  260.169575] dc_read_immediate: 0x0004281c = 0x00000000
+[  260.169583] dc_read_immediate: 0x00042c1c = 0x00000000
+[  260.169591] dc_read_immediate: 0x0004301c = 0x00000000
+[  260.169599] dc_read_immediate: 0x0004341c = 0x00000000
+[  260.169607] dc_read_immediate: 0x00083464 = 0x00000000
+[  260.169616] dc_read_immediate: 0x0008374c = 0x00000001
+[  260.169619] dc_write_immediate: 0x0008374c = 0x00000001
+[  260.169630] dc_read_immediate: 0x00083a34 = 0x00000001
+[  260.169633] dc_write_immediate: 0x00083a34 = 0x00000001
+[  260.169644] dc_read_immediate: 0x00083d1c = 0x00000000
+[  260.169652] dc_read_immediate: 0x00082bbc = 0x00000000
+[  260.169661] dc_read_immediate: 0x00080008 = 0x00000000
+[  260.169669] dc_read_immediate: 0x00080008 = 0x00000000
+[  260.169672] dc_isr: frm_start=0x6 frm_done=0x0 wb_frm_done=0x0
+[  272.036289] dc_read_immediate: 0x00000024 = 0x00000000
+[  272.036314] dc_read_immediate: 0x0000201c = 0x00000000
+[  272.036325] dc_read_immediate: 0x0000241c = 0x00000000
+[  272.036334] dc_read_immediate: 0x0000281c = 0x00000000
+[  272.036342] dc_read_immediate: 0x00002c1c = 0x00000000
+[  272.036350] dc_read_immediate: 0x0000301c = 0x00000000
+[  272.036358] dc_read_immediate: 0x0000341c = 0x00000000
+[  272.036367] dc_read_immediate: 0x00040024 = 0x00000000
+[  272.036376] dc_read_immediate: 0x0004201c = 0x00000000
+[  272.036384] dc_read_immediate: 0x0004241c = 0x00000000
+[  272.036392] dc_read_immediate: 0x0004281c = 0x00000000
+[  272.036400] dc_read_immediate: 0x00042c1c = 0x00000000
+[  272.036409] dc_read_immediate: 0x0004301c = 0x00000000
+[  272.036417] dc_read_immediate: 0x0004341c = 0x00000000
+[  272.036425] dc_read_immediate: 0x00083464 = 0x00000000
+[  272.036433] dc_read_immediate: 0x0008374c = 0x00000002
+[  272.036436] dc_write_immediate: 0x0008374c = 0x00000002
+[  272.036447] dc_read_immediate: 0x00083a34 = 0x00000002
+[  272.036450] dc_write_immediate: 0x00083a34 = 0x00000002
+[  272.036461] dc_read_immediate: 0x00083d1c = 0x00000000
+[  272.036469] dc_read_immediate: 0x00082bbc = 0x00000000
+[  272.036478] dc_read_immediate: 0x00080008 = 0x00000000
+[  272.036486] dc_read_immediate: 0x00080008 = 0x00000000
+[  272.036489] dc_isr: frm_start=0x0 frm_done=0x6 wb_frm_done=0x0
+[  272.052553] dc_read_immediate: 0x00000024 = 0x00000000
+[  272.052578] dc_read_immediate: 0x0000201c = 0x00000000
+[  272.052589] dc_read_immediate: 0x0000241c = 0x00000000
+[  272.052598] dc_read_immediate: 0x0000281c = 0x00000000
+[  272.052606] dc_read_immediate: 0x00002c1c = 0x00000000
+[  272.052615] dc_read_immediate: 0x0000301c = 0x00000000
+[  272.052623] dc_read_immediate: 0x0000341c = 0x00000000
+[  272.052631] dc_read_immediate: 0x00040024 = 0x00000000
+[  272.052640] dc_read_immediate: 0x0004201c = 0x00000000
+[  272.052649] dc_read_immediate: 0x0004241c = 0x00000000
+[  272.052657] dc_read_immediate: 0x0004281c = 0x00000000
+[  272.052665] dc_read_immediate: 0x00042c1c = 0x00000000
+[  272.052673] dc_read_immediate: 0x0004301c = 0x00000000
+[  272.052681] dc_read_immediate: 0x0004341c = 0x00000000
+[  272.052689] dc_read_immediate: 0x00083464 = 0x00000000
+[  272.052698] dc_read_immediate: 0x0008374c = 0x00000001
+[  272.052701] dc_write_immediate: 0x0008374c = 0x00000001
+[  272.052712] dc_read_immediate: 0x00083a34 = 0x00000001
+[  272.052715] dc_write_immediate: 0x00083a34 = 0x00000001
+[  272.052725] dc_read_immediate: 0x00083d1c = 0x00000000
+[  272.052734] dc_read_immediate: 0x00082bbc = 0x00000000
+[  272.052742] dc_read_immediate: 0x00080008 = 0x00000000
+[  272.052750] dc_read_immediate: 0x00080008 = 0x00000000
+[  272.052753] dc_isr: frm_start=0x6 frm_done=0x0 wb_frm_done=0x0
+[  283.919366] dc_read_immediate: 0x00000024 = 0x00000000
+[  283.919391] dc_read_immediate: 0x0000201c = 0x00000000
+[  283.919402] dc_read_immediate: 0x0000241c = 0x00000000
+[  283.919411] dc_read_immediate: 0x0000281c = 0x00000000
+[  283.919419] dc_read_immediate: 0x00002c1c = 0x00000000
+[  283.919427] dc_read_immediate: 0x0000301c = 0x00000000
+[  283.919436] dc_read_immediate: 0x0000341c = 0x00000000
+[  283.919444] dc_read_immediate: 0x00040024 = 0x00000000
+[  283.919453] dc_read_immediate: 0x0004201c = 0x00000000
+[  283.919461] dc_read_immediate: 0x0004241c = 0x00000000
+[  283.919469] dc_read_immediate: 0x0004281c = 0x00000000
+[  283.919478] dc_read_immediate: 0x00042c1c = 0x00000000
+[  283.919486] dc_read_immediate: 0x0004301c = 0x00000000
+[  283.919494] dc_read_immediate: 0x0004341c = 0x00000000
+[  283.919502] dc_read_immediate: 0x00083464 = 0x00000000
+[  283.919510] dc_read_immediate: 0x0008374c = 0x00000002
+[  283.919513] dc_write_immediate: 0x0008374c = 0x00000002
+[  283.919524] dc_read_immediate: 0x00083a34 = 0x00000002
+[  283.919528] dc_write_immediate: 0x00083a34 = 0x00000002
+[  283.919538] dc_read_immediate: 0x00083d1c = 0x00000000
+[  283.919546] dc_read_immediate: 0x00082bbc = 0x00000000
+[  283.919555] dc_read_immediate: 0x00080008 = 0x00000000
+[  283.919563] dc_read_immediate: 0x00080008 = 0x00000000
+[  283.919566] dc_isr: frm_start=0x0 frm_done=0x6 wb_frm_done=0x0
+[  283.935606] dc_read_immediate: 0x00000024 = 0x00000000
+[  283.935631] dc_read_immediate: 0x0000201c = 0x00000000
+[  283.935641] dc_read_immediate: 0x0000241c = 0x00000000
+[  283.935650] dc_read_immediate: 0x0000281c = 0x00000000
+[  283.935658] dc_read_immediate: 0x00002c1c = 0x00000000
+[  283.935666] dc_read_immediate: 0x0000301c = 0x00000000
+[  283.935675] dc_read_immediate: 0x0000341c = 0x00000000
+[  283.935683] dc_read_immediate: 0x00040024 = 0x00000000
+[  283.935692] dc_read_immediate: 0x0004201c = 0x00000000
+[  283.935700] dc_read_immediate: 0x0004241c = 0x00000000
+[  283.935709] dc_read_immediate: 0x0004281c = 0x00000000
+[  283.935717] dc_read_immediate: 0x00042c1c = 0x00000000
+[  283.935725] dc_read_immediate: 0x0004301c = 0x00000000
+[  283.935733] dc_read_immediate: 0x0004341c = 0x00000000
+[  283.935742] dc_read_immediate: 0x00083464 = 0x00000000
+[  283.935750] dc_read_immediate: 0x0008374c = 0x00000001
+[  283.935753] dc_write_immediate: 0x0008374c = 0x00000001
+[  283.935764] dc_read_immediate: 0x00083a34 = 0x00000001
+[  283.935767] dc_write_immediate: 0x00083a34 = 0x00000001
+[  283.935777] dc_read_immediate: 0x00083d1c = 0x00000000
+[  283.935785] dc_read_immediate: 0x00082bbc = 0x00000000
+[  283.935794] dc_read_immediate: 0x00080008 = 0x00000000
+[  283.935802] dc_read_immediate: 0x00080008 = 0x00000000
+[  283.935805] dc_isr: frm_start=0x6 frm_done=0x0 wb_frm_done=0x0
+[  292.455965] dc_read_immediate: 0x00000024 = 0x00000000
+[  292.455990] dc_read_immediate: 0x0000201c = 0x00000000
+[  292.456001] dc_read_immediate: 0x0000241c = 0x00000000
+[  292.456010] dc_read_immediate: 0x0000281c = 0x00000000
+[  292.456019] dc_read_immediate: 0x00002c1c = 0x00000000
+[  292.456027] dc_read_immediate: 0x0000301c = 0x00000000
+[  292.456035] dc_read_immediate: 0x0000341c = 0x00000000
+[  292.456043] dc_read_immediate: 0x00040024 = 0x00000000
+[  292.456052] dc_read_immediate: 0x0004201c = 0x00000000
+[  292.456061] dc_read_immediate: 0x0004241c = 0x00000000
+[  292.456069] dc_read_immediate: 0x0004281c = 0x00000000
+[  292.456077] dc_read_immediate: 0x00042c1c = 0x00000000
+[  292.456086] dc_read_immediate: 0x0004301c = 0x00000000
+[  292.456094] dc_read_immediate: 0x0004341c = 0x00000000
+[  292.456102] dc_read_immediate: 0x00083464 = 0x00000002
+[  292.456105] dc_write_immediate: 0x00083464 = 0x00000002
+[  292.456116] dc_read_immediate: 0x0008374c = 0x00000000
+[  292.456124] dc_read_immediate: 0x00083a34 = 0x00000000
+[  292.456132] dc_read_immediate: 0x00083d1c = 0x00000000
+[  292.456140] dc_read_immediate: 0x00082bbc = 0x00000000
+[  292.456148] dc_read_immediate: 0x00080008 = 0x00000000
+[  292.456157] dc_read_immediate: 0x00080008 = 0x00000000
+[  292.456160] dc_isr: frm_start=0x0 frm_done=0x1 wb_frm_done=0x0
+[  292.456290] vs_dc_commit_non_shadow_reg_cache: committing display 0 non shadow reg cache
+[  292.456308] vs_dpu_reg_cache_commit: i = 0, 0x000b6344 = 0x00000000
+[  292.456316] vs_dpu_reg_cache_commit: i = 1, 0x000c6000 = 0x00000000
+[  292.456321] vs_dpu_reg_cache_commit: i = 2, 0x000c9000 = 0x00000000
+[  292.456326] dc_write_immediate: 0x000b6104 = 0x00000002
+[  292.456337] dc_read_immediate: 0x000c5014 = 0x00000000
+[  292.456345] dc_read_immediate: 0x000909bc = 0x00000000
+[  292.456353] dc_read_immediate: 0x00083464 = 0x00000000
+[  292.456356] dc_write_immediate: 0x00083464 = 0x00000001
+[  292.456359] dc_write_immediate: 0x000c5004 = 0x00004320
+[  292.456362] dc_write_immediate: 0x000b6080 = 0x00000000
+[  292.456384] dc_read: 0x000b60e8 = 0x00000000
+[  292.456394] dc_read_immediate: 0x00083460 = 0x00000007
+[  292.456397] dc_write_immediate: 0x00083460 = 0x00000000
+[  292.456408] dc_read_immediate: 0x00080004 = 0x00000020
+[  292.456411] dc_write_immediate: 0x00080004 = 0x00000000
+[  292.456592] display_set_mode: display 1 is setting panel mode
+[  292.456606] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6724, 0x00000001].
+[  292.456614] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  292.456618] update_display_std_splice: display1 splice: 0, enable: 0
+[  292.456643] dc_read_immediate: 0x00014000 = 0x00000000
+[  292.456648] dc_write_immediate: 0x00014000 = 0x00000000
+[  292.456659] dc_read_immediate: 0x00020000 = 0x00000000
+[  292.456662] dc_write_immediate: 0x00020000 = 0x00000000
+[  292.456672] dc_read_immediate: 0x0009c000 = 0x00000000
+[  292.456675] dc_write_immediate: 0x0009c000 = 0x00000000
+[  292.456686] dc_read_immediate: 0x000b6650 = 0x00000000
+[  292.456689] dc_write_immediate: 0x000b6650 = 0x00000000
+[  292.456692] vs_dpu_reg_cache_update, entry_count: 1, [0x000c7000, 0x00000001].
+[  292.456698] dc_read: 0x00014088 = 0x00000009
+[  292.456702] dc_write: 0x00014e08 = 0x00000000
+[  292.456708] dc_write: 0x00014088 = 0x00000008
+[  292.456711] dc_write: 0x000d7000 = 0x00000001
+[  292.456715] dc_write: 0x00014290 = 0x00000000
+[  292.456719] dc_write: 0x00014288 = 0x00000000
+[  292.456722] vs_dpu_reg_cache_update, entry_count: 2, [0x000ca000, 0x00000001].
+[  292.456727] dc_read: 0x00020088 = 0x00000001
+[  292.456730] dc_write: 0x00020e08 = 0x00000000
+[  292.456733] dc_write: 0x00020088 = 0x00000000
+[  292.456736] dc_write: 0x000da000 = 0x00000004
+[  292.456739] dc_write: 0x00020290 = 0x00000000
+[  292.456742] dc_write: 0x00020288 = 0x00000000
+[  292.456747] dc_write_immediate: 0x000b64d4 = 0x00000000
+[  292.456758] dc_read_immediate: 0x00014000 = 0x00000000
+[  292.456761] dc_write_immediate: 0x00014000 = 0x00000001
+[  292.456772] dc_read_immediate: 0x00020000 = 0x00000000
+[  292.456775] dc_write_immediate: 0x00020000 = 0x00000001
+[  292.456785] dc_read_immediate: 0x0009c000 = 0x00000000
+[  292.456788] dc_write_immediate: 0x0009c000 = 0x00000001
+[  292.456798] dc_read_immediate: 0x000b6650 = 0x00000000
+[  292.456801] dc_write_immediate: 0x000b6650 = 0x00000001
+[  292.456804] vs_dc_commit_non_shadow_reg_cache: waitting display 1 frm done
+[  295.802282] dc_read_immediate: 0x00000024 = 0x00000000
+[  295.802307] dc_read_immediate: 0x0000201c = 0x00000000
+[  295.802318] dc_read_immediate: 0x0000241c = 0x00000000
+[  295.802327] dc_read_immediate: 0x0000281c = 0x00000000
+[  295.802335] dc_read_immediate: 0x00002c1c = 0x00000000
+[  295.802343] dc_read_immediate: 0x0000301c = 0x00000000
+[  295.802351] dc_read_immediate: 0x0000341c = 0x00000000
+[  295.802360] dc_read_immediate: 0x00040024 = 0x00000000
+[  295.802369] dc_read_immediate: 0x0004201c = 0x00000000
+[  295.802377] dc_read_immediate: 0x0004241c = 0x00000000
+[  295.802385] dc_read_immediate: 0x0004281c = 0x00000000
+[  295.802393] dc_read_immediate: 0x00042c1c = 0x00000000
+[  295.802402] dc_read_immediate: 0x0004301c = 0x00000000
+[  295.802410] dc_read_immediate: 0x0004341c = 0x00000000
+[  295.802418] dc_read_immediate: 0x00083464 = 0x00000000
+[  295.802426] dc_read_immediate: 0x0008374c = 0x00000002
+[  295.802429] dc_write_immediate: 0x0008374c = 0x00000002
+[  295.802440] dc_read_immediate: 0x00083a34 = 0x00000002
+[  295.802443] dc_write_immediate: 0x00083a34 = 0x00000002
+[  295.802454] dc_read_immediate: 0x00083d1c = 0x00000000
+[  295.802462] dc_read_immediate: 0x00082bbc = 0x00000000
+[  295.802470] dc_read_immediate: 0x00080008 = 0x00000000
+[  295.802479] dc_read_immediate: 0x00080008 = 0x00000000
+[  295.802482] dc_isr: frm_start=0x0 frm_done=0x6 wb_frm_done=0x0
+[  295.802600] vs_dc_commit_non_shadow_reg_cache: committing display 1 non shadow reg cache
+[  295.802619] vs_dpu_reg_cache_commit: i = 0, 0x000b6724 = 0x00000001
+[  295.802626] vs_dpu_reg_cache_commit: i = 1, 0x000c7000 = 0x00000001
+[  295.802631] vs_dpu_reg_cache_commit: i = 2, 0x000ca000 = 0x00000001
+[  295.802636] dc_write_immediate: 0x000b6104 = 0x00000002
+[  295.802647] dc_read_immediate: 0x000c5014 = 0x00000000
+[  295.802656] dc_read_immediate: 0x000909bc = 0x00000000
+[  295.802665] dc_read_immediate: 0x0008374c = 0x00000000
+[  295.802667] dc_write_immediate: 0x0008374c = 0x00000001
+[  295.802671] dc_write_immediate: 0x000c5004 = 0x00004320
+[  295.802675] dc_write_immediate: 0x000b6460 = 0x00000000
+[  295.802697] dc_read: 0x000b64c8 = 0x00000000
+[  295.802707] dc_read_immediate: 0x00083748 = 0x00000007
+[  295.802711] dc_write_immediate: 0x00083748 = 0x00000000
+[  295.802721] dc_read_immediate: 0x00080004 = 0x00000000
+[  295.802724] dc_write_immediate: 0x00080004 = 0x00000000
+[  295.802924] display_set_mode: display 2 is setting panel mode
+[  295.802937] vs_dpu_reg_cache_update, entry_count: 0, [0x000b6b04, 0x00000002].
+[  295.802945] update_display_vrr: display->vrr max_delay: 0, enable: 0
+[  295.802949] update_display_std_splice: display2 splice: 0, enable: 0
+[  295.802972] dc_read_immediate: 0x00018000 = 0x00000000
+[  295.802977] dc_write_immediate: 0x00018000 = 0x00000000
+[  295.802987] dc_read_immediate: 0x000ac000 = 0x00000000
+[  295.802990] dc_write_immediate: 0x000ac000 = 0x00000000
+[  295.803001] dc_read_immediate: 0x000b6a30 = 0x00000000
+[  295.803003] dc_write_immediate: 0x000b6a30 = 0x00000000
+[  295.803007] vs_dpu_reg_cache_update, entry_count: 1, [0x000c8000, 0x00000002].
+[  295.803014] dc_read: 0x00018088 = 0x00000001
+[  295.803017] dc_write: 0x00018e08 = 0x00000000
+[  295.803023] dc_write: 0x00018088 = 0x00000000
+[  295.803026] dc_write: 0x000d8000 = 0x00000002
+[  295.803030] dc_write: 0x00018290 = 0x00000000
+[  295.803034] dc_write: 0x00018288 = 0x00000000
+[  295.803039] dc_write_immediate: 0x000b68b4 = 0x00000000
+[  295.803050] dc_read_immediate: 0x00018000 = 0x00000000
+[  295.803053] dc_write_immediate: 0x00018000 = 0x00000001
+[  295.803063] dc_read_immediate: 0x000ac000 = 0x00000000
+[  295.803066] dc_write_immediate: 0x000ac000 = 0x00000001
+[  295.803077] dc_read_immediate: 0x000b6a30 = 0x00000000
+[  295.803079] dc_write_immediate: 0x000b6a30 = 0x00000001
+[  295.803082] vs_dc_commit_non_shadow_reg_cache: waitting display 2 frm done
+[  295.803085] vs_dc_commit_non_shadow_reg_cache: committing display 2 non shadow reg cache
+[  295.803089] vs_dpu_reg_cache_commit: i = 0, 0x000b6b04 = 0x00000002
+[  295.803092] vs_dpu_reg_cache_commit: i = 1, 0x000c8000 = 0x00000002
+[  295.803096] dc_write_immediate: 0x000b6104 = 0x00000002
+[  295.803106] dc_read_immediate: 0x000c5014 = 0x00000000
+[  295.803114] dc_read_immediate: 0x000909bc = 0x00000000
+[  295.803122] dc_read_immediate: 0x00083a34 = 0x00000000
+[  295.803125] dc_write_immediate: 0x00083a34 = 0x00000001
+[  295.803128] dc_write_immediate: 0x000c5004 = 0x00004320
+[  295.803132] dc_write_immediate: 0x000b6840 = 0x00000000
+[  295.803144] dc_read: 0x000b68a8 = 0x00000000
+[  295.803153] dc_read_immediate: 0x00083a30 = 0x00000007
+[  295.803157] dc_write_immediate: 0x00083a30 = 0x00000000
+[  295.803167] dc_read_immediate: 0x00080004 = 0x00000000
+[  295.803170] dc_write_immediate: 0x00080004 = 0x00000000
